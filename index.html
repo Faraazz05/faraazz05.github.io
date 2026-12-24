@@ -1,495 +1,208 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Faraz — AI Researcher & Engineer</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
-<link rel="icon" type="image/png" sizes="64x64" href="favicon.png"/>
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"/>
-<!-- #TODO: Add OG meta tags for social sharing:
-     <meta property="og:title" content="Faraz — AI Researcher & Engineer"/>
-     <meta property="og:description" content="..."/>
-     <meta property="og:image" content="og-image.png"/>
-     <meta property="og:url" content="https://faraazz05.github.io"/> -->
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1" rel="stylesheet"/>
-<link rel="stylesheet" href="desktop.css"/>
-<link rel="stylesheet" media="(max-width: 1024px)" href="tablet.css"/>
-<link rel="stylesheet" media="(max-width: 600px)" href="mobile.css"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faraz</title>
+<meta name="description" content="Faraz builds AI systems in Delhi and works on aviation data at IFOA. Projects, websites, research and writing.">
+<meta property="og:title" content="Faraz">
+<meta property="og:description" content="Faraz builds AI systems in Delhi and works on aviation data at IFOA. Projects, websites, research and writing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://faraazz05.github.io/">
+<meta property="og:image" content="https://faraazz05.github.io/IMG-20251007-WA0140.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&amp;family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="page">
 
-<div id="c-dot"></div>
-<div id="c-ring"></div>
-<div class="bg-glow glow-gold"></div>
-<div class="bg-glow glow-teal"></div>
-
-<!-- ══ PILL NAV ══ -->
-<nav id="pill-nav">
-  <a href="#hero"       class="nav-item active" data-s="hero"><span class="ms nav-icon">home</span><span class="nav-lbl">HOME</span></a>
-  <a href="#about"      class="nav-item" data-s="about"><span class="ms nav-icon">person</span><span class="nav-lbl">ABOUT</span></a>
-  <a href="#projects"   class="nav-item" data-s="projects"><span class="ms nav-icon">code_blocks</span><span class="nav-lbl">WORK</span></a>
-  <a href="#research"   class="nav-item" data-s="research"><span class="ms nav-icon">biotech</span><span class="nav-lbl">RESEARCH</span></a>
-  <a href="#experience" class="nav-item" data-s="experience"><span class="ms nav-icon">work_history</span><span class="nav-lbl">EXP</span></a>
-  <a href="#blogs"      class="nav-item" data-s="blogs"><span class="ms nav-icon">article</span><span class="nav-lbl">BLOG</span></a>
-  <a href="#writings"   class="nav-item" data-s="writings"><span class="ms nav-icon">auto_stories</span><span class="nav-lbl">WRITES</span></a>
-  <a href="#contact"    class="nav-item" data-s="contact"><span class="ms nav-icon">alternate_email</span><span class="nav-lbl">CONTACT</span></a>
+<header class="hero">
+<div class="hero-text">
+<nav aria-label="Main" class="nav">
+<a href="#work" class="nav-link">Work</a>
+<a href="#websites" class="nav-link">Websites</a>
+<a href="#research" class="nav-link">Research</a>
+<a href="#articles" class="nav-link">Articles</a>
+<a href="#experience" class="nav-link">Experience</a>
+<a href="#writing" class="nav-link">Writing</a>
+<a href="#contact" class="nav-link">Contact</a>
 </nav>
-
-<!-- ══ HERO ══ -->
-<section id="hero">
-  <canvas id="hero-canvas"></canvas>
-  <div class="hero-inner">
-    <div class="hero-badge reveal parallax" data-speed="0.03">
-      <div class="badge-dot"></div>
-      <span class="badge-text">// SYSTEM.INITIALIZING — DELHI, IN</span>
-    </div>
-    <h1 class="hero-name reveal d1 parallax" data-speed="0.05">
-      <span class="char-gold">F</span><span class="char-outline">A</span>RAZ
-    </h1>
-    <div class="hero-sub reveal d2 parallax" data-speed="0.02">
-      Independent AI Researcher &nbsp;·&nbsp; Engineer &nbsp;·&nbsp; BCA @ Jamia Hamdard
-    </div>
-    <p class="hero-bio reveal d3">
-      Building AI systems that learn, adapt, and endure — from multi-agent disaster networks to theories of artificial memory and persistent identity.
-    </p>
-    <div class="hero-actions reveal d4">
-      <!-- #TODO: Update href below to your actual resume PDF link (Google Drive / hosted PDF) -->
-      <a href="#projects" class="btn-gold">View My Work</a>
-      <a href="#contact"  class="btn-outline">Get in Touch</a>
-    </div>
-  </div>
-  <div class="scroll-hint"><div class="scroll-line"></div>SCROLL</div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ ABOUT ══ -->
-<section id="about">
-  <div class="wrap">
-    <div class="sec-num reveal">001 // IDENTITY_FILE</div>
-    <div class="about-grid">
-      <div class="about-photo-wrap reveal d1" onclick="openModal('about')">
-        <img src="IMG-20251007-WA0140.jpg" alt="Faraz" style="width:100%;height:100%;object-fit:cover;border-radius:20px"/>
-        <div class="photo-ring"></div>
-      </div>
-      <div>
-        <div class="about-tags reveal d1">
-          <span class="about-tag">Multi-Agent Systems</span>
-          <span class="about-tag">AI Memory</span>
-          <span class="about-tag">NLP</span>
-          <span class="about-tag">Open Source</span>
-        </div>
-        <p class="about-txt reveal d2">I'm Faraz — an independent AI researcher and BCA student building systems that go beyond benchmarks. My work sits at the intersection of multi-agent coordination, memory architecture, and the harder question of what it means for an artificial mind to genuinely develop.</p>
-        <p class="about-txt reveal d3">Currently obsessed with SENTINEL, a zero-budget disaster early-warning system for India, and a long-horizon research project into persistent AI identity.</p>
-        <div class="about-socials reveal d4">
-          <a href="https://github.com/Faraazz05" target="_blank" class="social-pill"><span class="ms" style="font-size:1rem">code</span>GitHub</a>
-          <a href="https://medium.com/@Faraazz05" target="_blank" class="social-pill"><span class="ms" style="font-size:1rem">article</span>Medium</a>
-          <a href="https://linkedin.com/in/Faraazz05" target="_blank" class="social-pill"><span class="ms" style="font-size:1rem">work</span>LinkedIn</a>
-        </div>
-        <button class="expand-hint reveal d5" onclick="openModal('about')">
-          <span class="ms" style="font-size:1rem">open_in_full</span> Read full story
-        </button>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ PROJECTS ══ -->
-<section id="projects">
-  <div class="wrap">
-    <div class="sec-num reveal">002 // PROJECT_INDEX</div>
-    <h2 class="sec-title reveal d1">Selected <span>Work</span></h2>
-    <div class="proj-bento" id="proj-grid"></div>
-    <div class="proj-footer reveal">
-      <button class="btn-outline" onclick="openModal('all-projects')">View All Projects</button>
-    </div>
-  </div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ RESEARCH ══ -->
-<section id="research">
-  <div class="wrap">
-    <div class="sec-num reveal">003 // RESEARCH_LAB</div>
-    <h2 class="sec-title reveal d1">Active <span>Research</span></h2>
-    <div class="research-card reveal d2" id="research-card"></div>
-  </div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ EXPERIENCE ══ -->
-<section id="experience">
-  <div class="wrap">
-    <div class="sec-num reveal">004 // WORK_HISTORY</div>
-    <h2 class="sec-title reveal d1">Where I've <span>Worked</span></h2>
-    <div class="exp-grid">
-      <div class="timeline-wrap" id="timeline"></div>
-      <div>
-        <div class="skills-side-title reveal d2">Tech <span style="color:var(--gold)">Stack</span></div>
-        <div class="skill-cloud" id="skill-cloud"></div>
-        <div class="exp-btns reveal d4">
-          <button class="btn-outline" onclick="openModal('all-exp')">Full Experience</button>
-          <button class="btn-outline" onclick="openModal('all-skills')">Full Tech Stack</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Commercial Mockups & Design Systems Strip -->
-    <div class="mockups-header reveal d2">
-      <div style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--gold);letter-spacing:0.16em;margin-bottom:8px">// COMMERCIAL DESIGN SYSTEMS &amp; CLIENT MOCKUPS</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:clamp(1.4rem, 2.8vw, 1.9rem);font-weight:700;color:var(--txt);margin-bottom:10px">Industry Mockups &amp; Production Blueprints</h3>
-      <p style="color:var(--txt2);font-size:0.92rem;max-width:680px;line-height:1.65">Custom responsive design systems and web platforms engineered for distinct business verticals. Built with intentional typography, micro-interactions, and conversion-focused architectures.</p>
-    </div>
-    <div class="mockups-grid" id="mockups-grid"></div>
-  </div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ BLOGS ══ -->
-<section id="blogs">
-  <div class="wrap">
-    <div class="sec-num reveal">005 // FIELD_NOTES</div>
-    <h2 class="sec-title reveal d1">From the <span>Blog</span></h2>
-    <div class="blogs-grid" id="blogs-grid"><div class="blogs-load">// FETCHING FROM MEDIUM...</div></div>
-    <div class="proj-footer reveal">
-      <a href="https://medium.com/@Faraazz05" target="_blank" class="btn-outline">All Articles on Medium</a>
-    </div>
-  </div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ WRITINGS ══ -->
-<section id="writings">
-  <div class="wrap">
-    <div class="sec-num reveal">006 // PERSONAL_LOGS</div>
-    <h2 class="sec-title reveal d1">The Things I Write<br/><span>When I'm Not Building</span></h2>
-    <div class="writings-header reveal d2">
-      <p class="writings-quote">I don't write to publish. I write to understand — the world, myself, and the unbearable silence between what is felt and what can be said.</p>
-      <div class="writings-byline">— Poems · Monologues · Prose · A Novel in progress</div>
-    </div>
-    <div class="writings-bento" id="writings-grid"></div>
-    <div class="writings-footer reveal">
-      <button class="btn-outline" onclick="openModal('all-writings')">View All Writings</button>
-    </div>
-  </div>
-</section>
-<div class="divider"></div>
-
-<!-- ══ CONTACT ══ -->
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-num reveal">007 // TRANSMIT</div>
-    <div class="contact-grid">
-      <div>
-        <h2 class="contact-hl reveal d1">Let's <span style="color:var(--gold)">Build</span><br/>Something Real.</h2>
-        <p class="contact-desc reveal d2">Open to research collaborations, AI engineering roles, consulting, and conversations that go somewhere interesting.</p>
-        <div class="cinfo-item reveal d3"><div class="cinfo-icon"><span class="ms" style="font-size:1.1rem;color:var(--gold)">mail</span></div><div><div class="cinfo-label">EMAIL</div><div class="cinfo-val"><a href="mailto:sp_mohdfaraz@outlook.com" style="text-decoration:none; color:inherit;">sp_mohdfaraz@outlook.com</a></div></div></div>
-        <div class="cinfo-item reveal d4"><div class="cinfo-icon"><span class="ms" style="font-size:1.1rem;color:var(--gold)">work</span></div><div><div class="cinfo-label">LINKEDIN</div><div class="cinfo-val">linkedin.com/in/Faraazz05</div></div></div>
-        <div class="cinfo-item reveal d5"><div class="cinfo-icon"><span class="ms" style="font-size:1.1rem;color:var(--gold)">code</span></div><div><div class="cinfo-label">GITHUB</div><div class="cinfo-val">github.com/Faraazz05</div></div></div>
-      </div>
-      <div class="reveal d2">
-        <div class="contact-panel">
-          <div class="enc-badge">SECURE_CHANNEL ↗</div>
-          <form action="https://api.web3forms.com/submit" method="POST">
-            <input type="hidden" name="access_key" value="223b5477-2c3f-4579-bc01-28197ad9351c">
-            <div class="form-group">
-              <label class="form-label">USER_IDENTITY</label>
-              <input type="text" name="name" class="form-line" placeholder="Your name" required/>
-            </div>
-            <div class="form-group">
-              <label class="form-label">GATEWAY_ADDRESS</label>
-              <input type="email" name="email" class="form-line" placeholder="you@domain.com" required/>
-            </div>
-            <div class="form-group">
-              <label class="form-label">INPUT_STRING</label>
-              <textarea name="message" class="form-line" placeholder="Project overview or collaboration idea..." rows="4" required></textarea>
-            </div>
-            <button type="submit" class="form-submit">Execute_Transmission</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer id="site-footer">
-  <span class="footer-copy">© 2026 Mohd Faraz · All rights reserved.</span>
-  <div class="footer-soc">
-    <a href="https://github.com/Faraazz05" target="_blank">GITHUB</a>
-    <a href="https://medium.com/@Faraazz05" target="_blank">MEDIUM</a>
-    <a href="https://linkedin.com/in/Faraazz05" target="_blank">LINKEDIN</a>
-  </div>
-</footer>
-
-<!-- ══ MODAL ══ -->
-<div id="modal-bg" onclick="closeBg(event)">
-  <div id="modal-box">
-    <button id="modal-close" onclick="closeModal()">✕</button>
-    <div id="modal-content"></div>
-  </div>
+<div class="hero-copy">
+<h1 class="hero-title">I’m Faraz. I build AI systems, and I write.</h1>
+<p class="hero-intro">I live in Delhi. I’m an aeronautical data engineer at IFOA, where I help turn the world’s official aviation data into one map. On the side I’m building a free weather warning system for India, writing a paper about AI memory, and taking on freelance work.</p>
+<div class="hero-links">
+<a href="mailto:sp_mohdfaraz@outlook.com" class="button-email">Email me</a>
+<a href="https://github.com/Faraazz05" target="_blank" rel="noopener" class="link">GitHub</a>
+<a href="https://linkedin.com/in/Faraazz05" target="_blank" rel="noopener" class="link">LinkedIn</a>
 </div>
+</div>
+</div>
+<img src="IMG-20251007-WA0140.jpg" width="960" height="1280" alt="Faraz writing by hand in a notebook at a worn wooden table" class="hero-photo">
+</header>
 
-<script>
-/* ══════════ DATA ══════════════════════════════ */
-// #TODO: Update project demo/repo links as they go live — demo:"#" means no live demo yet
-// #TODO: Add new projects to this array as they're completed and tested
-const PROJECTS=[
-  {id:1,name:"SENTINEL",tag:"Active",
-   tagline:"Scalable Early-Warning Network for Tracking & Intelligent Natural Events Locally",
-   summary:"Zero-budget, open-source multi-agent AI system for extreme weather early warning across all 748 Indian districts.",
-   tech:["Python","Multi-Agent","LLMs","RAG","FastAPI"],demo:"#",repo:"https://github.com/Faraazz05/SENTINEL",
-   detail:`<h3>The Problem</h3><p>India has 748 districts. Extreme weather kills thousands annually — not because data doesn't exist, but because there's no system that processes it in real time at district level and routes actionable warnings to the right people, for free.</p><h3>What I Built</h3><p>SENTINEL is a zero-budget, open-source multi-agent AI pipeline: ingestion agents pull live meteorological feeds in parallel, pattern-recognition agents run lightweight anomaly detection per stream, alert agents generate district-level warnings in local languages, and coordination agents route to first responders. Federated inference + peer-relay communication eliminates all cloud dependency. Sub-minute alert latency, zero spend.</p>`},
-  {id:4,name:"Customer Health Forensics",tag:"Completed",demoUnavailable:true,
-   tagline:"Churn intelligence platform — prediction, causal XAI, early warning",
-   summary:"Full-stack ML system processing 500K+ customer records: consensus XAI, behavioral drift detection, and LLM-generated retention intelligence — not just a churn score.",
-   tech:["XGBoost","SHAP","LIME","FastAPI","React"],demo:null,repo:"https://github.com/Faraazz05/churn-forensics",
-   detail:`<div style="display:inline-flex;align-items:center;gap:6px;background:rgba(234,179,8,.08);border:1px solid rgba(234,179,8,.3);color:#eab308;padding:6px 12px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:.78rem;margin-bottom:14px">&#9888; Live demo temporarily unavailable &mdash; update in progress</div><h3>The Problem</h3><p>SaaS companies lose 5–15% of customers monthly. Most see it coming too late. Existing tools either predict without explaining, or explain with a single XAI method that can be wrong.</p><h3>What I Built</h3><p>An 8-phase churn intelligence pipeline: XGBoost prediction (AUC 0.9273 on 500K records), consensus XAI using SHAP + LIME + AIX360 — a feature explanation is only labeled HIGH confidence when all three agree on direction and rank, drift detection combining PSI + KS-test to flag behavioral features shifting 4–6 weeks before churn spikes, and an LLM intelligence layer generating executive causal chains and prioritized retention actions. Full FastAPI backend + React dashboard.</p>`},
-  {id:3,name:"AI Lab — NEXUS",tag:"Completed",
-   tagline:"Personal AI Operating System — self-hosted, multi-agent, zero cost",
-   summary:"A persistent background daemon that runs research, job search, content creation, and coding workflows autonomously from your laptop — controlled from your phone via Telegram.",
-   tech:["LangGraph","Python","ChromaDB","Groq","Telegram Bot"],demo:null,repo:"https://github.com/Faraazz05/NEXUS",
-   detail:`<h3>The Problem</h3><p>Every AI productivity tool is either expensive, locked to someone else's infrastructure, or a glorified chatbot. I needed something that worked for me 24/7 — processing research papers, hunting contracts, generating leads, writing content — on 4GB RAM, no GPU, zero budget.</p><h3>What I Built</h3><p>NEXUS is not a wrapper. It's infrastructure. A persistent asyncio daemon reads a daily task file from my Obsidian vault, routes each task to the right agent via a LangGraph state machine, tracks rate limits per model per provider, streams live status to a Rich TUI, and sends Telegram updates when I'm away from my desk. ChromaDB session memory persists context across days. Everything runs on free or near-free APIs. You own the data, you own the pipeline.</p><p style="margin-top:12px;font-size:.88rem;color:var(--txt3)"><em>Note: The linked GitHub repository hosts complete system architecture documentation and workflow specifications (source code remains private).</em></p>`},
-  {id:7,name:"CopilOPS AIP",tag:"Completed",
-   tagline:"Aeronautical data engineering platform & flight operations geospatial cockpit",
-   summary:"High-integrity aeronautical platform ingesting official Belgium & Luxembourg eAIP (skeyes): deterministic geometry parsing, strict AIRAC cycle diffing, typed REST API, and interactive Leaflet cockpit for OCC dispatchers.",
-   tech:["Python","TypeScript","React","Node.js","Leaflet","Docker"],demo:"https://faraazz05.github.io/copilops-aip/",repo:"https://github.com/faraazz05/copilops-aip",
-   detail:`<h3>The Problem</h3><p>Flight dispatchers and Operations Control Centers (OCC) rely on official Aeronautical Information Publications (eAIP) published on strict 28-day AIRAC cycles by civil aviation authorities. Ingesting this data into operational software is notoriously vulnerable to messy legacy HTML structures, non-standard coordinate formats, unmodeled international border splines, and silent system fallbacks that fabricate dangerous defaults (such as assuming CAT 10 rescue/firefighting or paved asphalt runways when fields are unpublished).</p><h3>What I Built</h3><p>An end-to-end aeronautical data engineering pipeline and operational geospatial cockpit ingesting official Belgium &amp; Luxembourg eAIP snapshots from skeyes (AIRAC AMDT 010/2026). The deterministic Python extraction engine converts WGS84 coordinates via spherical rhumb geometry, handles 130 airspace sectors (generating 36-vertex circular polygons while strictly isolating unresolved borders without guessing), logs 137 real diagnostic anomalies with field-level provenance, and runs an 84-test automated verification suite. Data is served via a typed Node.js/Express REST API and rendered in a decluttered React + TypeScript cockpit featuring CartoDB Positron neutral basemaps, single-airway highlighting, and zero fake aviation fallbacks.</p>`},
-  {id:2,name:"RHEA",tag:"Active",
-   tagline:"Rare and High-risk disease Early warning and Analysis system",
-   summary:"Multi-agent AI framework for post-diagnosis intelligence in rare rheumatological diseases — MAS early warning, longitudinal monitoring, patient-centered explainability.",
-   tech:["FastAPI","Temporal Fusion Transformer","Mistral 7B","TimescaleDB","Conformal Prediction"],demo:"#",repo:null,
-   detail:`<h3>The Problem</h3><p>AI can diagnose common diseases well. For rare diseases like AOSD (1 in 100,000), the gap is everything that happens after diagnosis: no monitoring framework, no early warning for Macrophage Activation Syndrome (MAS) — a complication that destroys organs within days. Its biomarker signature appears before the clinical crisis. That window exists. Most patients never have access to the specialist who can read it.</p><h3>What I'm Building</h3><p>A seven-agent post-diagnosis intelligence system: Lab Trajectory Agent models longitudinal biomarkers, MAS Drift Detection Agent identifies the pre-crisis signature using a Temporal Fusion Transformer, Explainability Agent synthesizes outputs into patient/GP/specialist views, and an Uncertainty Quantification Agent makes every confidence gap visible. Fully local, zero API dependencies. Built from direct clinical experience — this is the system that would have mattered during my own AOSD and MAS hospitalization.</p>`},
-  {id:5,name:"Aegis-9",tag:"Completed",
-   tagline:"Any-hazard civic orchestrator — multi-agent disaster response with XAI governance",
-   summary:"7-agent IBM watsonx Orchestrate system that triages infrastructure incidents, explains decisions via XAI, requires human approval for high-impact actions, and executes coordinated response with a full audit trail.",
-   tech:["IBM watsonx","Multi-Agent","XAI","Flask","OpenAPI"],demo:"#",repo:"https://github.com/Faraazz05/Aegis-9",
-   detail:`<h3>The Problem</h3><p>Critical infrastructure failures — power grid, water, transport, healthcare — kill people when response is slow or uncoordinated. The Baltimore bridge collapse and Hurricane Beryl outages both showed the same failure: no system that could ingest the incident, explain the options, get human sign-off, and execute coordinated action simultaneously.</p><h3>What I Built</h3><p>Aegis-9 is a 7-agent orchestration system built on IBM watsonx Orchestrate: Sentinel triages and risk-scores the incident, Governor provides XAI rationale and holds an approval gate before any high-impact action, Planner drafts work orders, Scheduler assigns crews, Supply reserves inventory, Auditor compiles a timestamped compliance trail. Alert-to-approved-plan time: 4 minutes 32 seconds. Built for Call for Code SDG-9 hackathon.</p>`},
-  {id:8,name:"Commercial Web & Design Systems",tag:"Client Mockups",
-   tagline:"Bespoke industry web design systems & production mockups for commercial businesses",
-   summary:"Collection of tailored, conversion-focused responsive web applications engineered for distinct business sectors: fine dining restaurant, artisan roastery, corporate law firm, and luxury real estate.",
-   tech:["Modern Web","Tailwind CSS","Responsive Systems","UI/UX Architecture","Vercel"],demo:"https://restaurant-faraazz05.vercel.app/",repo:null,
-   detail:`<h3>Commercial Web Design Systems</h3><p>Engineered bespoke web applications with unique design systems, custom typography hierarchies, and industry-specific conversion flows:</p><ul><li><strong><a href="https://restaurant-faraazz05.vercel.app/" target="_blank" style="color:var(--gold)">Maison Vela</a></strong> — Fine dining &amp; culinary showcase with menu ledgers &amp; reservation flow.</li><li><strong><a href="https://cafe-faraazz05.vercel.app/" target="_blank" style="color:var(--gold)">Artisan Cafe</a></strong> — Specialty coffee roastery with origin tracing &amp; bakery catalog.</li><li><strong><a href="https://law-firm-faraazz05.vercel.app/" target="_blank" style="color:var(--gold)">Chambers &amp; Law Practice</a></strong> — Authoritative legal advisory platform with practice matrices &amp; intake forms.</li><li><strong><a href="https://real-estate-faraazz05.vercel.app/" target="_blank" style="color:var(--gold)">Worth Home Prime Real Estate</a></strong> — Architectural estate viewings &amp; viewing tour scheduling.</li></ul><p><em>Pipeline:</em> Healthcare &amp; Physiotherapy clinics, B2B SaaS startups, and Import/Export platforms publishing soon.</p>`},
-  {id:6,name:"Explainable Hybrid Text Gen",tag:"Completed",
-   tagline:"RNN + Transformer with Integrated Gradients XAI — full-stack, containerised",
-   summary:"Text generation system where explainability is first-class: LSTM trained from scratch on Shakespeare + DistilGPT2, with custom Integrated Gradients showing why each token was generated.",
-   tech:["PyTorch","LSTM","DistilGPT2","Integrated Gradients","FastAPI","React"],demo:"https://faraazz05.github.io/shakespeare-text-generator/",repo:"https://github.com/Faraazz05/shakespeare-text-generator",
-   detail:`<h3>The Problem</h3><p>Most text generation systems are black boxes. Most XAI tools are bolted on as afterthoughts. Neither approach is adequate when you need to understand and trust what a model is doing.</p><h3>What I Built</h3><p>A character-level LSTM trained from scratch on TinyShakespeare (930K parameters, ~1.50 val loss in 20 epochs) alongside DistilGPT2 for direct architecture comparison. The XAI layer uses custom Integrated Gradients — Sundararajan et al. (2017) — implemented directly in PyTorch without Captum: it integrates gradients along a path from zero baseline to actual input, computing each token's contribution to the output. FastAPI backend, React + TypeScript frontend, fully containerised with Docker Compose.</p>`}
-];
+<main>
+<section id="work" class="work">
+<h2 class="section-title">Things I’ve built</h2>
 
-const RESEARCH={
-  venue:"Working Paper · Targeting NeurIPS / ICLR / Cognitive Science Journal · arXiv preprint first",
-  title:"A Developmental Architecture for Persistent AI Memory: Theoretical Framework",
-  status:"Active — Paper 1 of 4",
-  summary:"Current transformer architectures have no genuine memory — they re-read rather than remember. This paper proposes a six-agent developmental memory system that solves hallucination, identity instability, and metacognitive failure simultaneously through architecture, not training patches.",
-  detail:`<h3>Central Question</h3>
-<p><em>"What would it mean for an artificial mind to genuinely exist — to have lived, learned, and become something through its own experience?"</em></p>
-<h3>Core Arguments</h3>
-<ul>
-  <li>Current transformer architectures have no genuine memory — they re-read rather than remember</li>
-  <li>Human memory is not one system but six interconnected systems; AI should mirror this</li>
-  <li>A developmental architecture — beginning near-zero and building through curriculum stages — solves hallucination, identity instability, and metacognition <em>simultaneously</em></li>
-  <li>The sleep mechanism (autonomous consolidation) is not optional — it is architecturally required for stable long-term learning</li>
-  <li>Ethics and values cannot be reliably imposed from outside — they must emerge through earned experience</li>
-</ul>
-<h3>Six-Agent Memory Architecture</h3>
-<ul>
-  <li><strong>Episodic Memory Agent</strong> — stores and indexes temporal experiences with full provenance</li>
-  <li><strong>Semantic Memory Agent</strong> — extracts and consolidates factual knowledge from episodes</li>
-  <li><strong>Procedural Memory Agent</strong> — learns and refines task-execution patterns over time</li>
-  <li><strong>Salience Agent</strong> — determines memory importance, retention priority, and forgetting curves</li>
-  <li><strong>Consolidation Agent</strong> — runs an always-on "dream cycle" compressing and integrating memory</li>
-  <li><strong>Core Identity Agent</strong> — maintains stable self-representation across all weight updates</li>
-</ul>
-<h3>What Makes This Novel</h3>
-<ul>
-  <li>No existing paper combines: developmental staging + multi-agent memory + always-on consolidation + provenance</li>
-  <li>Hallucination reframed as a <em>memory architecture problem</em>, not a model quality problem — with a structural fix rather than a training-side patch</li>
-  <li>The provenance layer (append-only, real vs synthetic memory distinction) has no precedent in AI memory literature</li>
-  <li>Formal treatment of identity stability as a measurable, designable property — no prior system in 40+ years of cognitive architecture research defines this as an architectural requirement</li>
-  <li>Argument that ethics must emerge through experience — a direct challenge to current alignment methodology</li>
-</ul>
-<h3>Paper 1 Sections</h3>
-<p>Abstract & Introduction · Related Work (CoALA, MIRIX, SALM, Differentiable Neural Computers) · Memory Taxonomy · Developmental Curriculum (5 stages) · Consolidation Architecture · Provenance Framework · Implications for alignment, identity, and AGI · Conclusion & Future Work</p>
-<h3>Four-Paper Roadmap</h3>
-<table style="width:100%;border-collapse:collapse;font-size:.88rem;margin-top:12px">
-  <tr style="color:var(--teal);font-family:'JetBrains Mono',monospace;font-size:.72rem">
-    <td style="padding:6px 10px;border-bottom:1px solid var(--border)">PAPER</td>
-    <td style="padding:6px 10px;border-bottom:1px solid var(--border)">FOCUS</td>
-    <td style="padding:6px 10px;border-bottom:1px solid var(--border)">STATUS</td>
-  </tr>
-  <tr><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--gold)">1 — Theoretical Framework</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt2)">Architecture, no implementation needed</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--teal)">ACTIVE</td></tr>
-  <tr><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt2)">2 — Episodic-Semantic Consolidation</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt2)">Implementation · hallucination reduction</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt3)">Year 1–2</td></tr>
-  <tr><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt2)">3 — Autonomous Offline Consolidation</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt2)">Dream cycle · provenance · identity stability</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);color:var(--txt3)">Year 2</td></tr>
-  <tr><td style="padding:6px 10px;color:var(--txt2)">4 — Full Developmental Curriculum</td><td style="padding:6px 10px;color:var(--txt2)">Ethics emergence · complete system</td><td style="padding:6px 10px;color:var(--txt3)">Year 3+</td></tr>
-</table>`
-};
+<article class="feature-wide">
+<div class="websites-intro">
+<div class="feature-wide-head">
+<h3 class="feature-title">eAIP</h3>
+<p class="feature-lead">The world’s official aviation data on one map. This is my day job at IFOA.</p>
+<div><a href="https://eaip.theifoa.com/" target="_blank" rel="noopener" class="text-link-light">eaip.theifoa.com</a></div>
+</div>
+<div class="feature-wide-text">
+<p class="feature-dark-body">Every country publishes its airports, airspace and routes in its own way. Some use web pages, some XML, some PDFs. Our pipeline collects them, checks them and puts them on one map, with more than 140 countries so far.</p>
+<p class="feature-dark-body">I write parsers for individual countries, the checks that stop bad data getting through, and the scheduler that follows aviation’s 28-day update cycle. I also work on the interface, on desktop and mobile. It’s for IFOA staff, so the link opens a sign-in page.</p>
+</div>
+</div>
+<figure class="ruler">
+<svg viewBox="0 0 1008 72" preserveAspectRatio="none" role="img" aria-label="A ruler with one tick per day and a long tick every 28 days" class="ruler-ticks"><rect x="0" y="0" width="4" height="72" fill="#F5A800"></rect><rect x="13" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="25" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="37" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="49" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="61" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="73" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="85" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="97" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="109" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="121" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="133" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="145" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="157" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="169" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="181" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="193" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="205" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="217" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="229" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="241" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="253" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="265" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="277" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="289" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="301" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="313" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="325" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="337" y="0" width="4" height="72" fill="#F5A800"></rect><rect x="349" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="361" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="373" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="385" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="397" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="409" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="421" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="433" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="445" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="457" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="469" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="481" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="493" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="505" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="517" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="529" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="541" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="553" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="565" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="577" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="589" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="601" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="613" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="625" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="637" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="649" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="661" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="673" y="0" width="4" height="72" fill="#F5A800"></rect><rect x="685" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="697" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="709" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="721" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="733" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="745" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="757" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="769" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="781" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="793" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="805" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="817" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="829" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="841" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="853" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="865" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="877" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="889" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="901" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="913" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="925" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="937" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="949" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="961" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="973" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="985" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="997" y="44" width="2" height="28" fill="#8FA1AA"></rect><rect x="1004" y="0" width="4" height="72" fill="#F5A800"></rect></svg>
+<div class="ruler-dates"><span>29 Oct</span><span>26 Nov</span><span>24 Dec</span><span>21 Jan</span></div>
+<figcaption class="dots-caption">One tick a day. On the long ones, new aviation data takes effect.</figcaption>
+</figure>
+</article>
 
-const EXPERIENCE=[
-  {role:"Freelance AI & Full-Stack Engineer",company:"Self-Employed · Client Solutions",period:"Jul 2026 — Present",
-   summary:"Delivered 6+ production deployments, 4 live commercial business mockups (Restaurant, Cafe, Law Firm, Real Estate), and AI automation pipelines.",
-   detail:`End-to-end engineering of production web platforms, ML applications, and automated business workflows for international clients.<br/><br/>
-<strong style="color:var(--gold)">Commercial Business Website Blueprints &amp; Mockups (Live):</strong><br/>
-• <strong>Fine Dining Restaurant:</strong> <a href="https://restaurant-faraazz05.vercel.app/" target="_blank" style="color:var(--gold);text-decoration:underline">Maison Vela</a> — Luxury culinary showcase with tasting menu ledgers &amp; private dining booking flow.<br/>
-• <strong>Specialty Roastery &amp; Cafe:</strong> <a href="https://cafe-faraazz05.vercel.app/" target="_blank" style="color:var(--gold);text-decoration:underline">Artisan Cafe</a> — Warm terracotta palette, single-origin bean origin tracing &amp; seasonal bakery catalog.<br/>
-• <strong>Boutique Law Firm:</strong> <a href="https://law-firm-faraazz05.vercel.app/" target="_blank" style="color:var(--gold);text-decoration:underline">Chambers &amp; Law Practice</a> — Authoritative editorial aesthetic, practice area matrices &amp; intake forms.<br/>
-• <strong>Luxury Real Estate:</strong> <a href="https://real-estate-faraazz05.vercel.app/" target="_blank" style="color:var(--gold);text-decoration:underline">Worth Home Prime Real Estate</a> — Deep emerald &amp; champagne gold architectural estate tours &amp; viewing scheduler.<br/>
-• <em>Upcoming Industry Pipeline:</em> Medical doctor portfolio &amp; physiotherapy clinics, B2B SaaS startup platforms, and global import/export trading portals.<br/><br/>
-<strong style="color:var(--gold)">Selected Production Web Deployments:</strong><br/>
-• <strong>Healthcare:</strong> <a href="https://www.freeflowphysiotherapy.com/" target="_blank" style="color:var(--gold);text-decoration:underline">FreeFlow Physiotherapy</a> — Clinic website with modern appointment routing &amp; patient interface.<br/>
-• <strong>E-Commerce:</strong> <a href="https://fitkartshop.com/" target="_blank" style="color:var(--gold);text-decoration:underline">FitKart Shop</a> — Full e-commerce store for fitness supplements &amp; wellness products.<br/>
-• <strong>Client Portfolios:</strong> <a href="https://dharanimuppana15.github.io/" target="_blank" style="color:var(--gold);text-decoration:underline">Dharani Muppana</a> — Showcase portfolio for business analysts.<br/>
-• <strong>Aviation Systems:</strong> <a href="https://faraazz05.github.io/copilops-aip/" target="_blank" style="color:var(--gold);text-decoration:underline">CopilOPS AIP</a> — Aeronautical data platform &amp; flight operations geospatial cockpit.<br/>
-• <strong>Production ML Deployments:</strong> Customer Health Forensics <span style="color:#eab308;font-size:.82rem;font-family:'JetBrains Mono',monospace">[⚠ Unavailable: Update in progress]</span> (XAI churn platform) and <a href="https://faraazz05.github.io/shakespeare-text-generator/" target="_blank" style="color:var(--gold);text-decoration:underline">Shakespeare Text Generator</a> (LSTM + Transformer).<br/>
-• <strong>Personal Portfolio:</strong> <a href="https://faraazz05.github.io/" target="_blank" style="color:var(--gold);text-decoration:underline">Faraazz05.github.io</a> — Interactive AI research &amp; engineering portfolio.<br/><br/>
-<strong style="color:var(--gold)">Business Automations &amp; AI Pipelines:</strong><br/>
-• <strong>Omnichannel Communication Center:</strong> Automated bulk messaging and document dispatch system via WhatsApp and email.<br/>
-• <strong>AI Content Generation:</strong> Automated workflow generating Instagram captions and marketing visuals.<br/>
-• <strong>B2B Lead Generation:</strong> Automated lead scraping, contact enrichment, and pipeline integration.<br/>
-• <strong>Churn Forensics:</strong> Machine learning retention and churn risk analytics for customer data.<br/><br/>
-<strong>Stack:</strong> Python · FastAPI · React / Modern Web · Machine Learning &amp; XAI · WhatsApp &amp; SMTP APIs · Automation Pipelines`},
-  {role:"Independent AI Researcher",company:"Self-Directed",period:"2024 — Present",
-   summary:"Designing research-grade multi-agent AI systems across climate, healthcare, and infrastructure.",
-   detail:"Designed and led SENTINEL (9-agent climate early-warning system for India), RHEA (7-agent rare disease intelligence layer), and Aegis-9 (multi-agent disaster response, IBM watsonx Hackathon Finalist). Applied multi-agent orchestration, XAI governance, uncertainty quantification, conformal prediction, and offline RL. Produced 3 active working papers targeting NeurIPS, ICLR, and arXiv."},
-  {role:"AI Engineering Intern",company:"Madrid Software · Delhi",period:"Feb 2026 — Apr 2026",
-   summary:"Built LLM automation workflows cutting manual processing time by 30%.",
-   detail:"Built and benchmarked LLM automation workflows using GPT-4, Claude, and Gemini — cutting manual processing time 30% across 3 production pipelines. Implemented modular prompt-engineering systems and FastAPI endpoints for AI-powered internal tooling."},
-  {role:"Machine Learning Intern",company:"Softnexs · Remote",period:"Aug 2025 — Jan 2026",
-   summary:"Engineered ML pipelines and optimized inference latency 35% via quantization.",
-   detail:"Engineered classification and regression ML pipelines end-to-end. Deployed FastAPI-served models via Docker + CI/CD on Render and AWS. Managed PostgreSQL schemas with SQLAlchemy ORM, Redis caching, and Celery async queues. Optimized inference latency 35% through model quantization."},
-  {role:"AI Marketing Strategist",company:"Storiiies AI · Contract",period:"Nov 2023 — Jan 2024",
-   summary:"Designed AI marketing funnels; grew engagement 35%.",
-   detail:"Designed AI-driven marketing funnels that increased user engagement by 35%. Built automated content workflows using ChatGPT and Midjourney. Acquired 20+ paid event attendees and onboarded an industry expert panelist."},
-  {role:"Project Manager",company:"BeTheSpotlight.in · Contract",period:"May 2023 — Aug 2023",
-   summary:"Managed end-to-end product launch; coordinated sell-out of first course batch.",
-   detail:"Managed end-to-end product launch working directly with the founder. Coordinated sell-out of the first communication course batch through community building and cross-channel execution."},
-  {role:"NFT Community Manager",company:"WomensCafe · Contract",period:"Aug 2022 — Jan 2023",
-   summary:"Contributed to 600-NFT collection sell-out in under 3 hours.",
-   detail:"Managed NFT community operations and sales coordination. Contributed to a 600-NFT collection sell-out in under 3 hours through community-driven launch strategy."},
-  {role:"Community Relations Manager",company:"Metanatics · Contract",period:"Mar 2022 — Aug 2022",
-   summary:"Grew 1K+ member NFT community; boosted participation 45%.",
-   detail:"Grew and managed a 1,000+ member NFT community. Deployed Discord automation bots and AI-assisted engagement systems. Boosted active participation 45% through prompt-led discussions and AMAs."}
-];
+<article class="feature">
+<div class="feature-text">
+<h3 class="feature-title">CopilOPS AIP</h3>
+<p class="feature-lead">A live map of Belgian and Luxembourg airspace for flight dispatchers.</p>
+<p class="feature-body">It reads the official aviation publications, which are messy and change every 28 days, and turns them into a map and an API. When a value is missing from the source it says so. It never fills in a guess, because a guessed runway surface is dangerous.</p>
+<div class="link-row"><a href="https://faraazz05.github.io/copilops-aip/" target="_blank" rel="noopener" class="text-link">Open the map</a><a href="https://github.com/faraazz05/copilops-aip" target="_blank" rel="noopener" class="text-link">Code on GitHub</a></div>
+</div>
+<a href="https://faraazz05.github.io/copilops-aip/" target="_blank" rel="noopener" class="feature-shot"><img src="img/copilops.jpg" width="1360" height="835" loading="lazy" alt="CopilOPS map showing airports and airspace zones over Belgium" class="shot-map"></a>
+</article>
 
-const SKILLS={
-  "AI & Machine Learning":{
-    pills:["Multi-Agent Systems","Large Language Models","RAG","NLP","Explainable AI (XAI)","Reinforcement Learning","Anomaly Detection","Knowledge Graphs","Chain-of-Thought","Few-Shot Learning","Transfer Learning","Conformal Prediction","Uncertainty Quantification","Prompt Engineering","AI Ethics & Governance"],
-    types:["gold","teal","gold","teal","gold","teal","gold","dim","teal","gold","dim","gold","teal","gold","dim"]
-  },
-  "Deep Learning & Architectures":{
-    pills:["PyTorch","TensorFlow","Keras","Transformers","LSTM / GRU","CNN + CBAM","Graph Attention Networks (GAT)","Vision Transformers (ViT)","Temporal Fusion Transformer","DistilGPT2","Mistral 7B","Prithvi-100M","Stable-Baselines3","d3rlpy (Offline RL)","MAPIE"],
-    types:["gold","teal","dim","gold","teal","gold","teal","gold","teal","dim","gold","teal","gold","dim","teal"]
-  },
-  "Classical ML & Data Science":{
-    pills:["Scikit-learn","XGBoost","LightGBM","CatBoost","Optuna","Pandas","NumPy","SciPy","Statsmodels","Matplotlib","Seaborn","Plotly","Tableau","Power BI","Excel"],
-    types:["gold","teal","teal","dim","dim","teal","gold","dim","dim","teal","dim","dim","gold","dim","dim"]
-  },
-  "XAI & Interpretability":{
-    pills:["SHAP","LIME","Integrated Gradients","Attention Rollout","AIX360","Evidently AI","PSI / KS-Test","Conformal Prediction (MAPIE)"],
-    types:["gold","gold","teal","dim","gold","teal","dim","gold"]
-  },
-  "LLMs & Agent Frameworks":{
-    pills:["LangGraph","LangChain","LangFlow","HuggingFace Hub","Ollama","IBM watsonx","OpenAI API","Sentence Transformers","RAG Pipelines","Multi-Agent Orchestration"],
-    types:["gold","teal","dim","teal","gold","gold","teal","dim","gold","teal"]
-  },
-  "NLP & Computer Vision":{
-    pills:["HuggingFace Transformers","NLTK","OpenCV","Pillow","PyMuPDF","Tokenization","Text Generation","Sentence Transformers"],
-    types:["gold","dim","teal","dim","dim","teal","gold","dim"]
-  },
-  "Backend & APIs":{
-    pills:["Python","FastAPI","Flask","Streamlit","REST APIs","OpenAPI 3.1","WebSockets","Async APIs","SQLAlchemy"],
-    types:["gold","gold","teal","dim","teal","gold","dim","teal","dim"]
-  },
-  "MLOps & Infrastructure":{
-    pills:["Docker","Apache Kafka","Celery","Redis","MLflow","CI/CD","Apache Airflow","Kubernetes","GitHub Actions","Terraform"],
-    types:["gold","teal","dim","gold","teal","dim","dim","dim","teal","dim"]
-  },
-  "Databases & Vector Stores":{
-    pills:["PostgreSQL","PostGIS","TimescaleDB","MySQL","SQLite","MongoDB","ChromaDB","Redis","Feature Engineering"],
-    types:["gold","gold","teal","dim","dim","dim","gold","teal","gold"]
-  },
-  "Cloud & DevOps":{
-    pills:["AWS","Azure","Oracle Cloud (Always-Free)","IBM Cloud","Render","Git","Bash","Jupyter","Google Colab"],
-    types:["gold","teal","gold","dim","dim","teal","dim","dim","dim"]
-  },
-  "Research & Knowledge Tools":{
-    pills:["Obsidian","Zotero","Research Design","Technical Writing","Literature Review","Figma","Canva","Postman"],
-    types:["gold","teal","gold","dim","teal","dim","dim","dim"]
-  },
-  "Languages":{
-    pills:["Python","SQL","Bash","YAML","JSON","R (Learning)","MATLAB / Octave (Learning)","C (Learning)"],
-    types:["gold","gold","teal","dim","dim","dim","dim","dim"]
-  }
-};
+<article class="feature-dark">
+<div class="feature-dark-text">
+<h3 class="feature-title">SENTINEL</h3>
+<p class="feature-lead">Early warnings for extreme weather, for every district in India.</p>
+<p class="feature-dark-body">The weather data already exists. It just doesn’t reach people at district level in time. SENTINEL uses a group of agents to read live feeds, spot anything unusual, write the warning in the local language and send it to first responders. It’s open source, runs without paid cloud services, and I’m still working on it.</p>
+<div><a href="https://github.com/Faraazz05/SENTINEL" target="_blank" rel="noopener" class="text-link-light">Code on GitHub</a></div>
+</div>
+<figure class="dots">
+<svg viewBox="0 0 340 220" role="img" aria-label="A grid of 748 dots" class="dots-svg"><defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.9" fill="#F5A800"></circle></pattern></defs><rect width="340" height="220" fill="url(#dots)"></rect></svg>
+<figcaption class="dots-caption">748 dots, one for each district it’s meant to cover.</figcaption>
+</figure>
+</article>
 
-// Skills featured on the experience side
-const FEATURED_SKILLS=[
-  {s:"Multi-Agent Systems",t:"sp-gold"},{s:"PyTorch",t:"sp-teal"},{s:"LangGraph",t:"sp-gold"},
-  {s:"Python",t:"sp-teal"},{s:"Explainable AI",t:"sp-gold"},{s:"FastAPI",t:"sp-dim"},
-  {s:"RAG",t:"sp-teal"},{s:"SHAP / LIME",t:"sp-gold"},{s:"Kafka",t:"sp-dim"},
-  {s:"Docker",t:"sp-teal"},{s:"PostgreSQL",t:"sp-dim"},{s:"LLMs",t:"sp-gold"}
-];
+<div class="project-list"><details class="project">
+<summary class="project-summary">
+<h3 class="project-name">Customer Health Forensics</h3>
+<span class="project-line">Predicts which customers are about to leave, and shows why.</span>
+<span class="project-status">Finished</span>
+</summary>
+<div class="project-body"><p class="project-text">An XGBoost model trained on 500,000 customer records, with an AUC of 0.9273. Each prediction is explained three separate ways, using SHAP, LIME and AIX360, and only gets marked high confidence when all three agree.</p><p class="project-text">It also watches for customer behaviour shifting four to six weeks before people start cancelling. FastAPI on the back, React on the front. The live demo is down while I update it.</p><div class="link-row"><a href="https://github.com/Faraazz05/churn-forensics" target="_blank" rel="noopener" class="text-link">Code on GitHub</a></div></div>
+</details><details class="project">
+<summary class="project-summary">
+<h3 class="project-name">RHEA</h3>
+<span class="project-line">Watches rare disease patients after they have been diagnosed.</span>
+<span class="project-status">In progress</span>
+</summary>
+<div class="project-body"><p class="project-text">I was hospitalised with AOSD, a disease about one in 100,000 people get, and with MAS, a complication that can destroy organs within days. MAS shows up in blood markers before it becomes a crisis, but most patients never see a specialist who can read them.</p><p class="project-text">RHEA tracks those lab results over time and warns early. It explains itself differently to the patient, the GP and the specialist, and says how unsure it is. Everything runs locally.</p><div class="link-row"></div></div>
+</details><details class="project">
+<summary class="project-summary">
+<h3 class="project-name">NEXUS</h3>
+<span class="project-line">Runs my research, job search and drafts in the background on my laptop.</span>
+<span class="project-status">Finished</span>
+</summary>
+<div class="project-body"><p class="project-text">Each day it reads a task file from my Obsidian notes, hands each task to the right agent and messages me on Telegram with progress. I built it to run on 4 GB of RAM with no GPU, using free or nearly free APIs.</p><p class="project-text">The repository has the architecture and workflow docs. The source code is private.</p><div class="link-row"><a href="https://github.com/Faraazz05/NEXUS" target="_blank" rel="noopener" class="text-link">Docs on GitHub</a></div></div>
+</details><details class="project">
+<summary class="project-summary">
+<h3 class="project-name">Aegis-9</h3>
+<span class="project-line">Plans the response when a power grid, water supply or bridge fails.</span>
+<span class="project-status">Finalist</span>
+</summary>
+<div class="project-body"><p class="project-text">Seven agents on IBM watsonx Orchestrate. They score the incident, draft work orders, assign crews and reserve supplies. Anything high impact waits for a person to approve it, and every step is logged. It went from alert to approved plan in 4 minutes 32 seconds.</p><p class="project-text">Built for the Call for Code SDG-9 hackathon on IBM watsonx, where it was a finalist.</p><div class="link-row"><a href="https://github.com/Faraazz05/Aegis-9" target="_blank" rel="noopener" class="text-link">Code on GitHub</a></div></div>
+</details><details class="project">
+<summary class="project-summary">
+<h3 class="project-name">Shakespeare text generator</h3>
+<span class="project-line">Writes in the style of Shakespeare and shows which letters led to each choice.</span>
+<span class="project-status">Finished</span>
+</summary>
+<div class="project-body"><p class="project-text">A small LSTM I trained from scratch, running next to DistilGPT2 so you can compare the two. I wrote the Integrated Gradients code directly in PyTorch to show how much each earlier token mattered.</p><div class="link-row"><a href="https://faraazz05.github.io/shakespeare-text-generator/" target="_blank" rel="noopener" class="text-link">Try it</a><a href="https://github.com/Faraazz05/shakespeare-text-generator" target="_blank" rel="noopener" class="text-link">Code on GitHub</a></div></div>
+</details></div>
+</section>
 
-// ── COMMERCIAL BUSINESS MOCKUPS ──────────────
-const BUSINESS_MOCKUPS=[
-  {
-    id:"rest",
-    cat:"Fine Dining & Gastronomy",
-    name:"Maison Vela — Fine Dining Restaurant",
-    desc:"Luxury culinary showcase featuring seasonal tasting menus, cellar wine archive, chef notes, and private dining reservation booking flow.",
-    stack:["Modern Web","Reservation Flow","Menu Architecture","Vercel"],
-    demo:"https://restaurant-faraazz05.vercel.app/",
-    badge:"Live Mockup"
-  },
-  {
-    id:"cafe",
-    cat:"Specialty Coffee & Bakery",
-    name:"Artisan Cafe & Specialty Roastery",
-    desc:"Warm earth-toned hospitality interface with single-origin bean origin tracing, roast profiles, seasonal bakery showcase, and table booking.",
-    stack:["Warm Minimalist","Roast Directory","Micro-Interactions","Vercel"],
-    demo:"https://cafe-faraazz05.vercel.app/",
-    badge:"Live Mockup"
-  },
-  {
-    id:"law",
-    cat:"Legal & Corporate Advisory",
-    name:"Chambers & Boutique Law Practice",
-    desc:"Authoritative, classical editorial aesthetic for legal counsel. Includes appellate practice matrices, partner profiles, and confidential case intake.",
-    stack:["Corporate Typography","Legal UX","Client Intake","Vercel"],
-    demo:"https://law-firm-faraazz05.vercel.app/",
-    badge:"Live Mockup"
-  },
-  {
-    id:"estate",
-    cat:"High-End Property & Architecture",
-    name:"Worth Home — Luxury Real Estate",
-    desc:"Editorial real estate portal with deep emerald and champagne accents, architectural estate viewings, floorplan metrics, and private tour booking.",
-    stack:["Editorial Layout","Property Specs","Tour Scheduler","Vercel"],
-    demo:"https://real-estate-faraazz05.vercel.app/",
-    badge:"Live Mockup"
-  },
-  {
-    id:"pipeline",
-    cat:"In Active Design & Staging",
-    name:"Next-Gen Industry Pipeline",
-    desc:"Bespoke production web blueprints currently in design & development: Doctor Portfolio & Physiotherapy Clinics, B2B SaaS Startups, and Global Import/Export platforms.",
-    stack:["Doctor & Clinic","Physiotherapy","B2B Startup","Import / Export"],
-    demo:null,
-    upcoming:true,
-    badge:"Publishing Soon"
-  }
-];
+<section id="websites" class="websites">
+<div class="websites-intro">
+<h2 class="websites-title">Websites</h2>
+<div class="websites-text">
+<p class="client-body">I design and build sites for businesses. <a href="https://www.freeflowphysiotherapy.com/" target="_blank" rel="noopener" class="strong-link">FreeFlow</a> is a physiotherapy clinic in Gurgaon. Patients use the site to read about treatments and book appointments.</p>
+<p class="client-body">I also made a portfolio for <a href="https://dharanimuppana15.github.io/" target="_blank" rel="noopener" class="strong-link">Dharani Muppana</a>, a business analyst.</p>
+<p class="client-body"><strong>FitKart</strong> is an online shop I built for fitness supplements and wellness products. It’s offline at the moment.</p>
+</div>
+</div>
+<div class="hero-copy">
+<p class="samples-intro">These four are samples. I made them up to show what I’d build for a business like yours, and they’re all live to click through.</p>
+<div class="samples"><div class="sample">
+<a href="https://restaurant-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-link"><img src="img/maison-vela.jpg" width="1352" height="830" loading="lazy" alt="Home page of Maison Vela" class="shot-site"></a>
+<p class="sample-caption"><a href="https://restaurant-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-name">Maison Vela</a><br>Restaurant, with menus and table booking</p>
+</div><div class="sample">
+<a href="https://cafe-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-link"><img src="img/vance-cafe.jpg" width="1352" height="830" loading="lazy" alt="Home page of Vance Café &amp; Bakery" class="shot-site"></a>
+<p class="sample-caption"><a href="https://cafe-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-name">Vance Café &amp; Bakery</a><br>Café, with menu and order ahead</p>
+</div><div class="sample">
+<a href="https://law-firm-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-link"><img src="img/law-firm.jpg" width="1352" height="830" loading="lazy" alt="Home page of Law firm" class="shot-site"></a>
+<p class="sample-caption"><a href="https://law-firm-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-name">Law firm</a><br>Practice areas and a case enquiry form</p>
+</div><div class="sample">
+<a href="https://real-estate-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-link"><img src="img/worth-home.jpg" width="1352" height="830" loading="lazy" alt="Home page of Worth Home" class="shot-site"></a>
+<p class="sample-caption"><a href="https://real-estate-faraazz05.vercel.app/" target="_blank" rel="noopener" class="sample-name">Worth Home</a><br>Estate agent, with listings and viewings</p>
+</div></div>
+</div>
+</section>
 
-// ── WRITINGS DATA ──────────────────────────────
-const WRITINGS=[
-  // ── POEMS ──
-  {
-    id:"w1",type:"Poem",big:true,
-    title:"Five Foot Promise",
-    excerpt:"I learned to count my breaths like little survivors, each one a stone on a hallway that led home to you. Following the hospital lights and the days that consumed my voice, you were the first voice I attempted to construct with my shattered mouth.",
-    full:`I learned to count my breaths like little survivors,
+<section id="research" class="research">
+<div class="research-text">
+<h2 class="section-title">Can an AI remember its own life?</h2>
+<p class="research-body">That’s the question behind the paper I’m writing. Today’s language models read their context again every time. Nothing they go through stays with them.</p>
+<p class="research-body">People have several kinds of memory that work together, so I’m proposing a design with six agents: one for events, one for facts, one for skills, one that decides what matters, one that sorts it all out the way sleep does, and one that holds on to a sense of self. I think a lot of what we call hallucination is really a memory problem.</p>
+<p class="research-note">Working title: A Developmental Architecture for Persistent AI Memory. It will go on arXiv first.</p>
+</div>
+<div class="papers"><h3 class="papers-title">Four papers planned</h3><ol class="ruled-list"><li class="paper"><span class="paper-current">The theory</span><span class="paper-when">Writing now</span></li><li class="paper"><span class="paper-title">Turning experiences into knowledge</span><span class="paper-when">Year 1 to 2</span></li><li class="paper"><span class="paper-title">Consolidating memory offline</span><span class="paper-when">Year 2</span></li><li class="paper"><span class="paper-title">The full system</span><span class="paper-when">Year 3 on</span></li></ol></div>
+</section>
+
+<section id="articles" class="articles">
+<h2 class="section-title">Articles</h2>
+<ol id="article-list" class="ruled-list">
+<li class="article"><span class="article-date">23 Jun 2026</span><div class="article-body"><a href="https://pub.towardsai.net/i-built-a-personal-ai-operating-system-on-a-4gb-laptop-with-no-gpu-here-is-what-actually-broke-2f74d98b8f87" target="_blank" rel="noopener" class="article-title">I Built a Personal AI Operating System on a 4GB Laptop With No GPU. Here Is What Actually Broke.</a><span class="article-source">Published in Towards AI</span></div></li>
+<li class="article"><span class="article-date">11 Jun 2026</span><div class="article-body"><a href="https://pub.towardsai.net/hallucination-is-a-memory-problem-why-no-amount-of-rlhf-will-fix-it-b97ee976e0f3" target="_blank" rel="noopener" class="article-title">Hallucination Is a Memory Problem: Why No Amount of RLHF Will Fix It</a><span class="article-source">Published in Towards AI</span></div></li>
+<li class="article"><span class="article-date">3 Jun 2026</span><div class="article-body"><a href="https://faraazz05.medium.com/explainability-ai-xai-inside-the-black-box-nobody-talks-about-57aaacde109c" target="_blank" rel="noopener" class="article-title">Explainability AI (XAI): Inside the Black Box Nobody Talks About</a></div></li>
+<li class="article"><span class="article-date">1 Jun 2026</span><div class="article-body"><a href="https://faraazz05.medium.com/the-memory-paradox-why-ai-systems-need-to-forget-to-remember-5dd1c99889d0" target="_blank" rel="noopener" class="article-title">The Memory Paradox: Why AI Systems Need to Forget to Remember</a></div></li>
+<li class="article"><span class="article-date">8 Dec 2025</span><div class="article-body"><a href="https://faraazz05.medium.com/how-a-frontend-mistake-cost-me-an-ibm-hackathon-win-and-what-it-taught-me-about-building-fast-e87e55000c01" target="_blank" rel="noopener" class="article-title">How a Frontend Mistake Cost Me an IBM Hackathon Win and What It Taught Me About Building Fast</a></div></li>
+</ol>
+<div><a href="https://medium.com/@Faraazz05" target="_blank" rel="noopener" class="text-link">All my articles on Medium</a></div>
+</section>
+
+<section id="experience" class="experience">
+<h2 class="section-title">Where I’ve worked</h2>
+<ol class="ruled-list"><li class="job">
+<span class="job-dates">Nov 2026 to now</span>
+<div class="job-body"><h3 class="job-title">Aeronautical data engineer, IFOA</h3><p class="job-text">I work on eAIP, IFOA’s aviation data platform: the country parsers, the data checks, AIRAC scheduling, automation and the interface.</p></div></li><li class="job">
+<span class="job-dates">Jul 2026 to now</span>
+<div class="job-body"><h3 class="job-title">Freelance engineer, self-employed</h3><p class="job-text">Websites, machine learning apps and automations for clients. The automations include bulk WhatsApp and email sending, lead generation, and Instagram captions and visuals.</p></div></li><li class="job">
+<span class="job-dates">2024 to now</span>
+<div class="job-body"><h3 class="job-title">Independent researcher, self-directed</h3><p class="job-text">SENTINEL, RHEA, Aegis-9 and the memory papers.</p></div></li><li class="job">
+<span class="job-dates">Feb to Apr 2026</span>
+<div class="job-body"><h3 class="job-title">AI engineering intern, Madrid Software, Delhi</h3><p class="job-text">Built LLM workflows with GPT-4, Claude and Gemini that cut manual processing time by 30% across three production pipelines.</p></div></li><li class="job">
+<span class="job-dates">Aug 2025 to Jan 2026</span>
+<div class="job-body"><h3 class="job-title">Machine learning intern, Softnexs, remote</h3><p class="job-text">Built and deployed ML pipelines on Render and AWS, and made inference 35% faster through quantization.</p></div></li></ol>
+<div class="early"><h3 class="sub-title">Before that</h3><ul class="early-list"><li class="early-job"><strong>AI marketing strategist</strong><br>Storiiies AI<br><span class="early-dates">Nov 2023 to Jan 2024</span></li><li class="early-job"><strong>Project manager</strong><br>BeTheSpotlight.in<br><span class="early-dates">May to Aug 2023</span></li><li class="early-job"><strong>NFT community manager</strong><br>WomensCafe<br><span class="early-dates">Aug 2022 to Jan 2023</span></li><li class="early-job"><strong>Community relations manager</strong><br>Metanatics<br><span class="early-dates">Mar to Aug 2022</span></li></ul></div>
+<div class="tools"><h3 class="sub-title">What I use most</h3><dl class="tools-list"><div class="tool"><dt class="tool-name">Models</dt><dd class="tool-items">PyTorch, Hugging Face, XGBoost, scikit-learn</dd></div><div class="tool"><dt class="tool-name">Agents</dt><dd class="tool-items">LangGraph, LangChain, Ollama, watsonx</dd></div><div class="tool"><dt class="tool-name">Explaining models</dt><dd class="tool-items">SHAP, LIME, Integrated Gradients, MAPIE</dd></div><div class="tool"><dt class="tool-name">Shipping</dt><dd class="tool-items">Python, FastAPI, PostgreSQL, Docker, React, TypeScript</dd></div></dl></div>
+</section>
+
+<section id="writing" class="writing">
+<div class="writing-text">
+<h2 class="section-title">Writing</h2>
+<p class="writing-intro">Poems, monologues and prose, plus a novel I’m still working on. Some of it is heavy.</p>
+<blockquote class="stanza"><p class="stanza-line">I learned to count my breaths like little survivors,</p><p class="stanza-line">each one a stone on a hallway that led home to you.</p><p class="stanza-line">Following the hospital lights and the days that consumed my voice,</p><p class="stanza-line">you were the first voice I attempted to construct with my shattered mouth.</p></blockquote>
+<p class="stanza-source">From “Five Foot Promise”</p>
+</div>
+<div class="pieces"><div class="pieces-list"><details class="piece"><summary class="piece-summary"><span class="piece-title">Five Foot Promise</span><span class="piece-type">Poem</span></summary><div class="piece-text">I learned to count my breaths like little survivors,
 each one a stone on a hallway that led home to you.
 Following the hospital lights and the days that consumed my voice,
 you were the first voice I attempted to construct with my shattered mouth.
@@ -532,13 +245,7 @@ to protect you from the nights I created, to make a house where you can smile.
 Because you were the reason I relearned speech,
 the reason I learned to find my feet and the determination to put them forward.
 Because of you I knew mornings existed — small, obstinate, fierce.
-Stay. Let me spend the remainder of my breath on making you laugh.`
-  },
-  {
-    id:"w2",type:"Poem",big:false,
-    title:"How does it feel?",
-    excerpt:"How does it feel to be unwanted? To be loved, yet still suffer? How does it feel to look alive but feel dead inside?",
-    full:`Am I dead inside?
+Stay. Let me spend the remainder of my breath on making you laugh.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">How does it feel?</span><span class="piece-type">Poem</span></summary><div class="piece-text">Am I dead inside?
 Perhaps not.
 I most likely feel alive —
 I walk, move, eat, breathe, think, feel.
@@ -576,13 +283,7 @@ How does it feel?
 How does it feel???
 How? How? How?
 
-Guess I'll never know.`
-  },
-  {
-    id:"w3",type:"Poem",big:false,
-    title:"The Weight Of Tears",
-    excerpt:"I am jealous of people bustling around. I am jealous of the healthy people. All I wish for is just one normal day.",
-    full:`I am jealous of people bustling around.
+Guess I'll never know.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">The Weight Of Tears</span><span class="piece-type">Poem</span></summary><div class="piece-text">I am jealous of people bustling around.
 I am jealous of the healthy people.
 I get mad when people complain about a headache or a cold.
 I get mad when I find myself drowning in their sympathy.
@@ -609,14 +310,7 @@ Promises were made — but they remain unfulfilled.
 
 All I see is a broken man in the mirror.
 All I see is a broken man,
-And his reflection getting blurred by the water running down from his weary eyes.`
-  },
-  // ── NOVEL ──
-  {
-    id:"w4",type:"Novel — Preface",big:true,novel:true,
-    title:"The Preface of Forsaken Ka",
-    excerpt:"In the ancient symbolism of the Ankh, life and death are entwined like inseparable lovers. But what happens when death becomes a recurring visitor, knocking at your door again and again, only to leave you behind with unbearable agony?",
-    full:`In the ancient symbolism of the Ankh, life, and death are entwined like inseparable lovers. Perhaps Life is defined as being locked in an embrace with death, as a man is locked to a woman; both are keys to each other... But what happens when death becomes a recurring visitor, knocking at your door again and again, only to leave you behind with unbearable agony? Imagine waking up every time, your soul dragged back from the abyss, yet cursed to endure the torment of survival. You begin to pray — not for salvation, but for the mercy of a peaceful end, or perhaps, just a quick one.
+And his reflection getting blurred by the water running down from his weary eyes.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">The Preface of Forsaken Ka</span><span class="piece-type">Novel, preface</span></summary><div class="piece-text">In the ancient symbolism of the Ankh, life, and death are entwined like inseparable lovers. Perhaps Life is defined as being locked in an embrace with death, as a man is locked to a woman; both are keys to each other... But what happens when death becomes a recurring visitor, knocking at your door again and again, only to leave you behind with unbearable agony? Imagine waking up every time, your soul dragged back from the abyss, yet cursed to endure the torment of survival. You begin to pray — not for salvation, but for the mercy of a peaceful end, or perhaps, just a quick one.
 
 This is the reality for one soul, a person whose existence is trapped in the land of heroes. A place where the air is thick with the echo of songs, sung in reverence to the brave, the fallen, and those who dared to challenge fate. Sacrifice is a melody that haunts the streets, and courage is whispered as a bedtime story to the children who dream of becoming legends.
 
@@ -624,14 +318,7 @@ Yet, the person we speak of never foresaw what destiny had in store for them. Th
 
 This story is not about love and the consequent affection, nor about intrigue and thrilling adventures, nor even a realistic fragment of life. It is against most structurally usable narratives. Instead, it engulfs you in what death is — not the Hollywood-style grim reaper deaths. What does it feel like, as a human being, to be dying? Is it the slow fade to darkness or is it the desperate screaming at the body while the mind is slowly being shredded? Is it really painful, or is the agony, there and then, in the mere process of coming back?
 
-What is more, here you shall not seek any sort of comfort in loving or any sort of satisfaction in being a hero. It is a story in which one does not only hear the characters breathe when they are alive, gasp their last when they die, and wince when they are in agony. Allow me to introduce you to a story that has no concept of death as the finality but only as the beginning of eternal suffering.`
-  },
-  // ── MONOLOGUES ──
-  {
-    id:"w5",type:"Monologue",big:false,
-    title:"Who am I?",
-    excerpt:"Who am I? A vessel with bone, skin and blood running in the veins. We talk, walk, laugh, cry and exist just to pretend to be more than we are.",
-    full:`Who am I? pathetic question, isn't it? I mean — who even asks that? Someone who has lost his memory probably... But that's not the case with me!
+What is more, here you shall not seek any sort of comfort in loving or any sort of satisfaction in being a hero. It is a story in which one does not only hear the characters breathe when they are alive, gasp their last when they die, and wince when they are in agony. Allow me to introduce you to a story that has no concept of death as the finality but only as the beginning of eternal suffering.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">Who am I?</span><span class="piece-type">Monologue</span></summary><div class="piece-text">Who am I? pathetic question, isn't it? I mean — who even asks that? Someone who has lost his memory probably... But that's not the case with me!
 
 So, then who am I? A vessel with bone, skin and blood running in the veins. There are a lot of people like me, so many vessels. We talk, walk, laugh, cry and exist just to pretend to be more than we are — pretending to be something else. But we have a name! And my name? My name is Mohd Faraz!
 
@@ -653,26 +340,13 @@ Is it because we somewhat happened to make mistakes we can't undo, or unsay thin
 
 We all suffered. Whose torment is heavier — mine or yours? Pain isn't a competition; it just exists. Well still, after all this, I don't have an answer to the question.
 
-Who am I?`
-  },
-  {
-    id:"w6",type:"Prose",big:false,
-    title:"The Void.",
-    excerpt:"Nothing feels real — not my thoughts, nor my existence. And yet I wish it were true. I hurt myself today just to remind myself that I am still alive.",
-    full:`Nothing feels real — not my thoughts, nor my existence. And yet I wish it were true. I hurt myself today just to remind myself that I am still alive, not just a hollow decoy full of pain stitched together by regrets and despair disguised in the wind, which is howling, and the hailstorm is pouring down, and I am in no position to make it stop.
+Who am I?</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">The Void.</span><span class="piece-type">Prose</span></summary><div class="piece-text">Nothing feels real — not my thoughts, nor my existence. And yet I wish it were true. I hurt myself today just to remind myself that I am still alive, not just a hollow decoy full of pain stitched together by regrets and despair disguised in the wind, which is howling, and the hailstorm is pouring down, and I am in no position to make it stop.
 
 What have I really become? My friend, you and I are no different. It feels as though I am walking on thin air, suspended only by a fragile thread of faith. That thread binds everything together, stretching endlessly across the void, and yet I fear it could snap at any moment.
 
 My sweetest little friend, when I walk along this thread, I am terrified of falling — and a part of me secretly wants to fall. I am afraid to walk, afraid to fall, afraid even to feel. Along this path, I have crushed a thousand lives — each one was a chance to make a version of myself that might have been entirely different from what I am now. Every chance I destroyed was a beginning, a life I could have lived, and with every failure, I buried another self in the graveyard of possibility. But each one was tangled with other lives too, and in breaking mine, I broke theirs.
 
-So it is not only that I hurt myself. With every step, I kill the flame of will.`
-  },
-  // ── REMAINING WRITINGS (available in "all writings" modal) ──
-  {
-    id:"w7",type:"Poem",big:false,
-    title:"Oh my sweet little dreamer",
-    excerpt:"Oh my sweet little dreamer, what have they done to you? You were just a child when they called you 'mentally unstable'.",
-    full:`Oh my sweet little dreamer, what have they done to you?
+So it is not only that I hurt myself. With every step, I kill the flame of will.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">Oh my sweet little dreamer</span><span class="piece-type">Poem</span></summary><div class="piece-text">Oh my sweet little dreamer, what have they done to you?
 
 Cry!
 Cry!
@@ -713,21 +387,9 @@ I wish you were not so unlucky
 — at least for them.
 
 Oh my sweet little dreamer...
-what are you?`
-  },
-  {
-    id:"w8",type:"Poem",big:false,
-    title:"The sin of choosing yourself",
-    excerpt:"First strike, second strike… the third one too. Those cheeks that once turned red from blushing now burned red with the color of blood.",
-    full:`First strike, second strike… apparently the third one too. And it continued, until those cheeks that once turned red from blushing or a touch of cosmetic now burned red with the color of blood. Why? Just because this time, in stitching love back together, the choice dared to include herself over them.
+what are you?</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">The sin of choosing yourself</span><span class="piece-type">Poem</span></summary><div class="piece-text">First strike, second strike… apparently the third one too. And it continued, until those cheeks that once turned red from blushing or a touch of cosmetic now burned red with the color of blood. Why? Just because this time, in stitching love back together, the choice dared to include herself over them.
 
-First insult, second insult… apparently the third one too. And it continued, until the respect built over years of work, blood, sweat, and unbroken giving was shattered in a single night. Why? Just because this time, a sin was committed... the sin of choosing himself over them.`
-  },
-  {
-    id:"w9",type:"Prose",big:false,
-    title:"Birth is a curse",
-    excerpt:"To be born is a wound, a curse upon the life of one. What's even the meaning of this fragile life? The world is already a graveyard, massacring everyone.",
-    full:`To be born is a wound, a curse upon the life of one. Bound in a torment of blood and spirit.
+First insult, second insult… apparently the third one too. And it continued, until the respect built over years of work, blood, sweat, and unbroken giving was shattered in a single night. Why? Just because this time, a sin was committed... the sin of choosing himself over them.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">Birth is a curse</span><span class="piece-type">Prose</span></summary><div class="piece-text">To be born is a wound, a curse upon the life of one. Bound in a torment of blood and spirit.
 
 What's even the meaning of this fragile life? Now you want to kill yourself? A meaningless act. You think it's an escape from everything... But guess what, you are already too late to perform it. To erase your mere filthy existence. The world is already a graveyard, massacring everyone. Every corner here is shrouded in darkness, even under the gloomy light of the sun.
 
@@ -745,13 +407,7 @@ These decisions will whisper in your ears as a regret, stabbing you again and ag
 
 And in the end, here you stand — a forsaken soul, bound eternally to torment within this prison of existence. Being born wasn't a gift but an eternal joke, a curse disguised as life. There is no salvation here, no divine mercy, only the ceaseless suffering that chains you to this cruel reality. You were never meant to find peace, only to endure the torment until the bitter end.
 
-In this endless cycle of pain and regret, you remain a prisoner — a hollow soul wandering through the graves of ashes and shattered hopes. From the very moment of your birth, you were doomed. Being born is such a drag, isn't it?`
-  },
-  {
-    id:"w10",type:"Monologue",big:false,
-    title:"Death: a gift or a foe?",
-    excerpt:"Death — what is it even about? A soul departing from its fragile vessel. A release from the torment that life so cruelly holds? Or the opening of a new chapter in the abyss of dark eternity?",
-    full:`Death — what is it even about? A soul departing from its fragile vessel, the mere human body? A release from the torment that life so cruelly holds? Or is it the opening of a new chapter in the abyss of dark eternity? Is death a gift, a divine release from every torment, or the ultimate foe lurking in the shadows of existence? These questions gnaw at my very bones, yet the answers remain elusive, shrouded in mystery.
+In this endless cycle of pain and regret, you remain a prisoner — a hollow soul wandering through the graves of ashes and shattered hopes. From the very moment of your birth, you were doomed. Being born is such a drag, isn't it?</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">Death: a gift or a foe?</span><span class="piece-type">Monologue</span></summary><div class="piece-text">Death — what is it even about? A soul departing from its fragile vessel, the mere human body? A release from the torment that life so cruelly holds? Or is it the opening of a new chapter in the abyss of dark eternity? Is death a gift, a divine release from every torment, or the ultimate foe lurking in the shadows of existence? These questions gnaw at my very bones, yet the answers remain elusive, shrouded in mystery.
 
 Some call death beautiful — a quiet escape from the unbearable weight of suffering. Others see death as a walking nightmare, the ultimate betrayal of life. Or perhaps death is a new beginning in the eternal world. But, what is it truly?
 
@@ -771,13 +427,7 @@ When life becomes a hollow echo, stripped of its purpose, you begin to see it fo
 
 Indeed, life is a prison for a soul and mind. Death is the only escape from it. If you achieve it, will it be a merciful end — with no regrets and freeing from the sufferings you ever endured? Or a sorrowful one which crushes everything with its weight — things that you ever desired or held once dear?
 
-So, why do we seek death?`
-  },
-  {
-    id:"w11",type:"Prose",big:false,
-    title:"The cage of time",
-    excerpt:"Time! We all do things by it, live by it, eat by it, work by it. But we truly don't understand it. Time is a mystery that no one can understand.",
-    full:`Time! Time! Time! We talk about it everyday, it's a part of our daily life — I don't have time, I have a deadline, give me some time, Time heals everything, you will get better by time, you need some time, you will forget them by time, it's just about some time.
+So, why do we seek death?</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">The cage of time</span><span class="piece-type">Prose</span></summary><div class="piece-text">Time! Time! Time! We talk about it everyday, it's a part of our daily life — I don't have time, I have a deadline, give me some time, Time heals everything, you will get better by time, you need some time, you will forget them by time, it's just about some time.
 
 Apparently, I know what time is, you know what time is, we all know what time is and how it works. Do we really know? We all think we do but we don't. Time is a mystery that no one can understand.
 
@@ -793,13 +443,7 @@ Time is memory and anticipation entangled — a cruel teacher that gives the tes
 
 Time is a curious duality that governs every one of our mere existences, which is too fragile, that can break anytime. It's ironic how time can make me feel affluent — rather than having a lot of money but having a lot of time. Improvised — performing without a retake and not knowing what to speak and do in the next scene. And yet simultaneously keeping everything, every moment, every breath you take, together.
 
-In the relentless passage of time, I discover moments of joy and the time of despair.`
-  },
-  {
-    id:"w12",type:"Prose",big:false,
-    title:"The prayer before the fall",
-    excerpt:"My lord, I have condemned myself on a pitiful journey that I ought to take. Perhaps I am scared of losing everything I own and owe someone once.",
-    full:`My lord, I have condemned myself on a pitiful journey that I ought to take. Perhaps I am scared of losing everything I own and owe someone once.
+In the relentless passage of time, I discover moments of joy and the time of despair.</div></details><details class="piece"><summary class="piece-summary"><span class="piece-title">The prayer before the fall</span><span class="piece-type">Prose</span></summary><div class="piece-text">My lord, I have condemned myself on a pitiful journey that I ought to take. Perhaps I am scared of losing everything I own and owe someone once.
 
 My lord, I shall not be afraid of the quest I have chosen for myself in the beautiful, living, full garden of destiny.
 
@@ -821,295 +465,82 @@ My lord, I am not able to stop now, even if you send the mightiest angel of your
 
 My lord, I have come to hundreds of conclusions why I should not walk on the path where I will be denying your guidance for the lust I have — for the desire I dream of. Perhaps I have only one conclusion why I should walk on it without giving it another thought.
 
-My lord, I now become the Death, Despair, Agony — a being which has no knowledge of your existence or anyone else. I now walk on the things I want.`
+My lord, I now become the Death, Despair, Agony — a being which has no knowledge of your existence or anyone else. I now walk on the things I want.</div></details></div></div>
+</section>
+</main>
+
+<footer id="contact" class="contact">
+<div class="contact-row">
+<div class="contact-text">
+<h2 class="section-title">Get in touch</h2>
+<p class="contact-intro">If you have a role, a project, or a question about anything here, write to me.</p>
+<a href="mailto:sp_mohdfaraz@outlook.com" class="contact-email">sp_mohdfaraz@outlook.com</a>
+</div>
+<form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="form">
+<input type="hidden" name="access_key" value="223b5477-2c3f-4579-bc01-28197ad9351c">
+<div class="field"><label for="f-name" class="field-label">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required class="input"></div>
+<div class="field"><label for="f-email" class="field-label">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" required class="input"></div>
+<div class="field"><label for="f-msg" class="field-label">Message</label><textarea id="f-msg" name="message" rows="5" required class="input-message"></textarea></div>
+<button type="submit" class="button-send">Send</button>
+<p id="form-status" class="form-status" role="status"></p>
+</form>
+</div>
+<div class="footer-row">
+<span class="link">© 2026 Mohd Faraz</span>
+<div class="footer-links"><a href="https://github.com/Faraazz05" target="_blank" rel="noopener" class="link">GitHub</a><a href="https://linkedin.com/in/Faraazz05" target="_blank" rel="noopener" class="link">LinkedIn</a><a href="https://medium.com/@Faraazz05" target="_blank" rel="noopener" class="link">Medium</a></div>
+</div>
+</footer>
+</div>
+
+<script>
+// The five articles in the page are a fallback. This swaps in the latest from Medium.
+const articleList = document.getElementById('article-list');
+const make = (tag, className, text = '') => Object.assign(document.createElement(tag), { className, textContent: text });
+fetch('https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@Faraazz05')
+  .then((response) => response.json())
+  .then(({ status, items }) => {
+    if (status !== 'ok' || !items.length) return;
+    articleList.replaceChildren(...items.slice(0, 5).map((item) => {
+      const url = new URL(item.link);
+      if (url.protocol !== 'https:') throw new Error('Unexpected link');
+      const date = new Date(item.pubDate.replace(' ', 'T') + 'Z');
+      const row = make('li', 'article');
+      const body = make('div', 'article-body');
+      // Titles arrive with HTML entities such as &amp;
+      const title = new DOMParser().parseFromString(item.title, 'text/html').body.textContent;
+      const link = make('a', 'article-title', title);
+      Object.assign(link, { href: url.origin + url.pathname, target: '_blank', rel: 'noopener' });
+      body.append(link);
+      if (url.hostname.endsWith('towardsai.net')) body.append(make('span', 'article-source', 'Published in Towards AI'));
+      const day = date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+      row.append(make('span', 'article-date', day), body);
+      return row;
+    }));
+  })
+  .catch(() => {}); // keep the fallback
+
+// Send the form without leaving the page. Without JavaScript it posts normally.
+const form = document.getElementById('contact-form');
+const statusLine = document.getElementById('form-status');
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const button = form.querySelector('button');
+  button.disabled = true;
+  statusLine.textContent = 'Sending…';
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: new FormData(form),
+    });
+    const result = await response.json();
+    if (!response.ok || !result.success) throw new Error(result.message);
+    form.reset();
+    statusLine.textContent = 'Thanks, your message was sent.';
+  } catch (error) {
+    statusLine.textContent = 'That didn’t send. Please email me instead.';
   }
-];
-
-const BLOG_PLACEHOLDERS=[
-  {title:"On Building AI That Remembers",date:"Coming Soon",excerpt:"What persistent memory means for artificial intelligence — architecturally and philosophically.",img:"blog-img-1"},
-  {title:"SENTINEL: Designing for Zero Budget",date:"Coming Soon",excerpt:"How to build a production-grade multi-agent system when every compute dollar counts.",img:"blog-img-2"},
-  {title:"The Identity Problem in AI Systems",date:"Coming Soon",excerpt:"When an AI updates its weights, does it remain the same system? Less philosophical than it seems.",img:"blog-img-3"}
-];
-
-/* ══════════ RENDER ════════════════════════════ */
-// Bento: card 0 = big (span 2), card 3 = big
-function renderProjects(){
-  const grid=document.getElementById('proj-grid');
-  const list=PROJECTS.slice(0,4);
-  grid.innerHTML=list.map((p,i)=>{
-    const isBig=(i===0||i===3);
-    const demoLink=p.demoUnavailable
-      ? `<span class="plink warn" style="cursor:default" title="Update in progress" onclick="event.stopPropagation()">&#9888; Unavailable: Update in progress</span>`
-      : (p.demo&&p.demo!=='#'
-        ? `<a href="${p.demo}" target="_blank" class="plink gold" onclick="event.stopPropagation()">&#9655; Demo</a>`
-        : `<span class="plink" style="opacity:.35;cursor:default">&#9655; Demo Soon</span>`);
-    const repoLink=p.repo?`<a href="${p.repo}" target="_blank" class="plink" onclick="event.stopPropagation()">&#9405; Repo</a>`:`<span class="plink" style="opacity:.35;cursor:default">&#9405; Private</span>`;
-    return `<div class="proj-card reveal d${(i%3)+1}${isBig?' big':''}" data-num="${String(p.id).padStart(2,'0')}" onclick="openModal('proj-${p.id}')">
-      <div class="proj-num">${String(p.id).padStart(2,'0')} &middot; <span style="color:var(--teal)">${p.tag}</span>${p.demoUnavailable?' &middot; <span style="color:#eab308;font-size:.66rem">&#9888; Update in progress</span>':''}</div>
-      <div class="proj-name">${p.name}</div>
-      <div class="proj-sum">${p.summary}</div>
-      <div class="proj-stack">${p.tech.slice(0,isBig?5:3).map(t=>`<span class="stack-tag">${t}</span>`).join('')}</div>
-      <div class="proj-links">${demoLink}${repoLink}</div>
-    </div>`;
-  }).join('');
-  observeReveal();
-}
-
-function renderResearch(){
-  document.getElementById('research-card').innerHTML=`
-    <div class="research-venue">${RESEARCH.venue}</div>
-    <div class="research-title">${RESEARCH.title}</div>
-    <div class="research-sum">${RESEARCH.summary}</div>
-    <div class="research-status"><div class="status-dot"></div>${RESEARCH.status}</div>
-    <div style="margin-top:22px"><button class="btn-link" onclick="openModal('research')">Read full research scope</button></div>`;
-}
-
-function renderTimeline(){
-  const tl=document.getElementById('timeline');
-  const visible=EXPERIENCE.slice(0,4);
-  tl.innerHTML=`<div class="timeline-line"></div>`+
-    visible.map((e,i)=>`
-      <div class="timeline-item reveal d${i+1}" onclick="openModal('exp-${i}')">
-        <div class="timeline-dot"></div>
-        <div class="tl-period">${e.period}</div>
-        <div class="tl-role">${e.role}</div>
-        <div class="tl-company">${e.company}</div>
-        <div class="tl-summary">${e.summary}</div>
-      </div>`).join('');
-  observeReveal();
-}
-
-function renderSkillCloud(){
-  document.getElementById('skill-cloud').innerHTML=FEATURED_SKILLS.map((s,i)=>
-    `<span class="skill-pill ${s.t} reveal d${(i%4)+1}">${s.s}</span>`).join('');
-  observeReveal();
-}
-
-function renderMockups(){
-  const grid=document.getElementById('mockups-grid');
-  if(!grid)return;
-  grid.innerHTML=BUSINESS_MOCKUPS.map((m,i)=>{
-    const isUp=m.upcoming;
-    const action=isUp
-      ? `<span class="mockup-pill"><span class="status-dot" style="background:var(--gold);box-shadow:0 0 6px var(--gold)"></span>${m.badge}</span>`
-      : `<a href="${m.demo}" target="_blank" class="btn-gold" style="font-size:.76rem;padding:7px 16px">&#9655; Live Preview</a>
-         <span class="mockup-pill"><span class="status-dot"></span>${m.badge}</span>`;
-    return `<div class="mockup-card reveal d${(i%3)+1}${isUp?' upcoming':''}">
-      <div class="mockup-cat">${m.cat}</div>
-      <div class="mockup-name">${m.name}</div>
-      <div class="mockup-desc">${m.desc}</div>
-      <div class="mockup-stack">${m.stack.map(s=>`<span class="stack-tag">${s}</span>`).join('')}</div>
-      <div class="mockup-links">${action}</div>
-    </div>`;
-  }).join('');
-  observeReveal();
-}
-
-// Writings: card 0 = big, card 3 = big (novel)
-function renderWritings(){
-  const grid=document.getElementById('writings-grid');
-  const featured = ['w1', 'w9', 'w7', 'w4'].map(id => WRITINGS.find(w => w.id === id));
-  grid.innerHTML=featured.map((w,i)=>`
-    <div class="write-card reveal d${(i%3)+1}${w.big?' big':''}${w.novel?' novel':''}" onclick="openModal('writing-${w.id}')">
-      <div class="write-type">${w.type}</div>
-      <div class="write-title">${w.title}</div>
-      <div class="write-excerpt">${w.excerpt}</div>
-      <button class="write-open">Read</button>
-    </div>`).join('');
-  observeReveal();
-}
-
-async function fetchBlogs(){
-  const grid=document.getElementById('blogs-grid');
-  try{
-    const res=await fetch('https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@Faraazz05');
-    const data=await res.json();
-    if(data.status==='ok'&&data.items&&data.items.length>0){
-      showBlogs(data.items.slice(0,3).map((item,i)=>({
-        title:item.title,
-        date:new Date(item.pubDate).toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}),
-        excerpt:(item.description||'').replace(/<[^>]+>/g,'').slice(0,110)+'…',
-        link:item.link,img:item.thumbnail||(item.description?item.description.match(/<img[^>]+src="([^">]+)"/)?.[1]:null)||null,cls:`blog-img-${i+1}`
-      })));
-    }else showBlogs(BLOG_PLACEHOLDERS.map(b=>({...b,link:'https://medium.com/@Faraazz05'})));
-  }catch{showBlogs(BLOG_PLACEHOLDERS.map(b=>({...b,link:'https://medium.com/@Faraazz05'})));}
-}
-function showBlogs(items){
-  document.getElementById('blogs-grid').innerHTML=items.map((b,i)=>`
-    <div class="blog-card reveal d${i+1}">
-      <div class="blog-img">
-        <div class="blog-img-inner ${b.img?'':'blog-img-'+(i+1)}"${b.img?` style="background-image:url('${b.img}')"`:''}>
-        </div><div class="blog-img-gradient"></div>
-      </div>
-      <div class="blog-body">
-        <div class="blog-date">${b.date}</div>
-        <div class="blog-title">${b.title}</div>
-        <div class="blog-excerpt">${b.excerpt}</div>
-        <a href="${b.link||'https://medium.com/@Faraazz05'}" target="_blank" class="blog-read">Read on Medium</a>
-      </div>
-    </div>`).join('');
-  observeReveal();
-}
-
-/* ══════════ MODAL ═════════════════════════════ */
-function openModal(type){
-  const c=document.getElementById('modal-content');
-  if(type==='about'){
-    c.innerHTML=`<div class="m-meta">AI Researcher · Engineer · BCA Student · Delhi, India</div><h2>About Faraz</h2><hr class="m-hr"/>
-      <h3>What I Do</h3><p>I build AI systems that go beyond benchmarks — architectures with genuine adaptability, memory, and purpose. My work spans zero-budget production deployments (SENTINEL), hybrid reasoning architectures (RHEA), and long-horizon research into what it means for an artificial mind to genuinely develop.</p>
-      <h3>How I Think</h3><p>I sit comfortably with unresolved questions. The best problems in AI aren't the ones with neat solutions — they're the ones that force you to reconsider the framing. I prefer depth over speed, understanding over output.</p>
-      <h3>What I'm Looking For</h3><p>Remote AI/ML engineering or research roles where I can build something with actual consequence. Interested in teams thinking seriously about agent memory, multi-system coordination, or AI reliability at scale. Open to collaborations, consulting, and conversations that go somewhere interesting.</p>
-      <h3>Beyond the Work</h3><p>Genuinely interested in the philosophy of mind — both artificial and biological. The questions my research raises about AI identity and experience are ones I take seriously, not just as engineering problems but as questions worth sitting with.</p><p>I also write — poems, monologues, prose, and a novel that's slowly becoming something. Writing is how I think when the code isn't enough.</p>`;
-  } else if(type==='research'){
-    c.innerHTML=`<div class="m-meta">${RESEARCH.venue}</div><h2>${RESEARCH.title}</h2><hr class="m-hr"/>${RESEARCH.detail}`;
-  } else if(type==='all-projects'){
-    c.innerHTML=`<h2>All Projects</h2><p class="m-meta">Complete catalogue</p>`+
-      PROJECTS.map(p=>{
-        const dBtn=p.demoUnavailable
-          ? `<span class="btn-outline warn" style="font-size:.82rem;padding:8px 18px;cursor:default">&#9888; Unavailable: Update in progress</span>`
-          : (p.demo&&p.demo!=='#'
-            ? `<a href="${p.demo}" target="_blank" class="btn-gold" style="font-size:.82rem;padding:8px 18px">&#9655; Demo</a>`
-            : `<span class="btn-outline" style="font-size:.82rem;padding:8px 18px;opacity:.4;cursor:default">&#9655; Demo Soon</span>`);
-        const rBtn=p.repo?`<a href="${p.repo}" target="_blank" class="btn-outline" style="font-size:.82rem;padding:8px 18px">&#9405; Repo</a>`:`<span class="btn-outline" style="font-size:.82rem;padding:8px 18px;opacity:.4;cursor:default">&#9405; Private</span>`;
-        return `<hr class="m-hr"/>
-        <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
-          <div><div class="m-meta" style="margin-bottom:4px">${p.tag}${p.demoUnavailable?' &middot; <span style="color:#eab308">&#9888; Update in progress</span>':''}</div><h3 style="color:var(--txt);margin-top:0">${p.name}</h3></div>
-        </div>
-        <p>${p.tagline}</p>
-        <div class="m-tags">${p.tech.map(t=>`<span class="stack-tag">${t}</span>`).join('')}</div>
-        <div class="m-actions">${dBtn}${rBtn}</div>`;
-      }).join('');
-  } else if(type.startsWith('proj-')){
-    const id=parseInt(type.split('-')[1]);
-    const p=PROJECTS.find(x=>x.id===id);
-    const dBtn=p.demoUnavailable
-      ? `<span class="btn-outline warn" style="cursor:default">&#9888; Demo Unavailable (Update in progress)</span>`
-      : (p.demo&&p.demo!=='#'
-        ? `<a href="${p.demo}" target="_blank" class="btn-gold">&#9655; Live Demo</a>`
-        : `<span class="btn-outline" style="opacity:.4;cursor:default">&#9655; Demo Soon</span>`);
-    const rBtn=p.repo?`<a href="${p.repo}" target="_blank" class="btn-outline">&#9405; Repository</a>`:`<span class="btn-outline" style="opacity:.4;cursor:default">&#9405; Private Repo</span>`;
-    c.innerHTML=`<div class="m-meta">${p.tagline} &middot; ${p.tag}${p.demoUnavailable?' &middot; <span style="color:#eab308">&#9888; Update in progress</span>':''}</div><h2>${p.name}</h2>
-      <div class="m-tags">${p.tech.map(t=>`<span class="stack-tag">${t}</span>`).join('')}</div>
-      <hr class="m-hr"/>${p.detail}
-      <div class="m-actions">${dBtn}${rBtn}</div>`;
-  } else if(type==='all-exp'){
-    c.innerHTML=`<h2>Full Experience</h2><p class="m-meta">Roles, projects, and what I've shipped</p>`+
-      EXPERIENCE.map(e=>`<hr class="m-hr"/>
-        <div style="display:flex;justify-content:space-between;align-items:start">
-          <div><h3 style="color:var(--txt);margin:0 0 4px">${e.role}</h3>
-          <div style="color:var(--txt3);font-size:.88rem;margin-bottom:12px">${e.company}</div></div>
-          <div class="m-meta" style="white-space:nowrap">${e.period}</div>
-        </div><p>${e.detail}</p>`).join('');
-  } else if(type==='all-skills'){
-    c.innerHTML=`<h2>Full Tech Stack</h2><p class="m-meta">Everything I work with, by domain</p>`+
-      Object.entries(SKILLS).map(([cat,data])=>`<hr class="m-hr"/><h3>${cat}</h3>
-        <div class="m-tags">${data.pills.map((s,i)=>`<span class="skill-pill ${data.types[i]==='gold'?'sp-gold':data.types[i]==='teal'?'sp-teal':'sp-dim'}" style="animation:none">${s}</span>`).join('')}</div>`).join('');
-  } else if(type.startsWith('exp-')){
-    const i=parseInt(type.split('-')[1]);
-    const e=EXPERIENCE[i];
-    c.innerHTML=`<div class="m-meta">${e.company} · ${e.period}</div><h2>${e.role}</h2><hr class="m-hr"/><p>${e.detail}</p>`;
-  } else if(type.startsWith('writing-')){
-    const wid=type.split('writing-')[1];
-    const w=WRITINGS.find(x=>x.id===wid);
-    c.innerHTML=`<div class="m-meta">${w.type}</div>
-      <h2 style="font-family:'Lora',serif;font-weight:500">${w.title}</h2>
-      <hr class="m-hr"/>
-      <div class="writing-modal-body">${w.full}</div>`;
-  } else if(type==='all-writings'){
-    c.innerHTML=`<h2>All Writings</h2><p class="m-meta">Poems · Monologues · Prose · Novel</p>`+
-      WRITINGS.map(w=>`<hr class="m-hr"/>
-        <div class="m-meta" style="margin-bottom:8px">${w.type}</div>
-        <h3 style="font-family:'Lora',serif;font-weight:500;color:var(--txt);margin-top:0">${w.title}</h3>
-        <p style="font-family:'Lora',serif;font-style:italic">${w.excerpt}</p>
-        <button class="write-open" onclick="openModal('writing-${w.id}')" style="margin-top:4px">Read full piece</button>`).join('');
-  }
-  document.getElementById('modal-bg').classList.add('open');
-  document.body.style.overflow='hidden';
-}
-function closeModal(){document.getElementById('modal-bg').classList.remove('open');document.body.style.overflow=''}
-function closeBg(e){if(e.target===document.getElementById('modal-bg'))closeModal()}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-
-/* ══════════ CURSOR (Desktop Fine Pointer Only) ═ */
-const dot=document.getElementById('c-dot'),ring=document.getElementById('c-ring');
-const isFinePointer = window.matchMedia('(pointer: fine)').matches;
-if(isFinePointer && dot && ring){
-  let mx=-100,my=-100,rx=-100,ry=-100;
-  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
-  (function anim(){
-    rx+=(mx-rx)*.14;ry+=(my-ry)*.14;
-    dot.style.transform=`translate(${mx-3.5}px,${my-3.5}px)`;
-    ring.style.transform=`translate(${rx-17}px,${ry-17}px)`;
-    requestAnimationFrame(anim);
-  })();
-}
-function hookHover(){
-  if(!isFinePointer) return;
-  document.querySelectorAll('a,button,[onclick],.proj-card,.research-card,.timeline-item,.blog-card,.about-photo-wrap,.write-card').forEach(el=>{
-    el.addEventListener('mouseenter',()=>document.body.classList.add('hovering'));
-    el.addEventListener('mouseleave',()=>document.body.classList.remove('hovering'));
-  });
-}
-
-/* ══════════ HERO CANVAS ═══════════════════════ */
-(function(){
-  const cv=document.getElementById('hero-canvas'),ctx=cv.getContext('2d');
-  let W,H,nodes=[],cmx=window.innerWidth/2,cmy=window.innerHeight/2;
-  document.addEventListener('mousemove',e=>{cmx=e.clientX;cmy=e.clientY});
-  document.addEventListener('touchmove',e=>{if(e.touches&&e.touches[0]){cmx=e.touches[0].clientX;cmy=e.touches[0].clientY}},{passive:true});
-  function resize(){W=cv.width=window.innerWidth;H=cv.height=document.getElementById('hero').offsetHeight;init()}
-  function init(){nodes=[];const n=Math.floor(W*H/12000);for(let i=0;i<n;i++)nodes.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22,r:Math.random()*1.6+.4,gold:Math.random()>.55})}
-  function draw(){
-    ctx.clearRect(0,0,W,H);
-    nodes.forEach(n=>{n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1;const dx=cmx-n.x,dy=cmy-n.y,d=Math.sqrt(dx*dx+dy*dy);if(d<180){n.x+=dx*.0007;n.y+=dy*.0007}});
-    for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const dx=nodes[i].x-nodes[j].x,dy=nodes[i].y-nodes[j].y,d=Math.sqrt(dx*dx+dy*dy);if(d<130){const op=(1-d/130)*.3;ctx.strokeStyle=(nodes[i].gold||nodes[j].gold?`rgba(200,168,75,${op})`:`rgba(0,191,168,${op})`);ctx.lineWidth=.5;ctx.beginPath();ctx.moveTo(nodes[i].x,nodes[i].y);ctx.lineTo(nodes[j].x,nodes[j].y);ctx.stroke()}}
-    nodes.forEach(n=>{const dx=cmx-n.x,dy=cmy-n.y,d=Math.sqrt(dx*dx+dy*dy);if(d<170){const op=(1-d/170)*.55;ctx.strokeStyle=`rgba(200,168,75,${op})`;ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(n.x,n.y);ctx.lineTo(cmx,cmy);ctx.stroke()}ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,Math.PI*2);ctx.fillStyle=n.gold?'rgba(200,168,75,.8)':'rgba(0,191,168,.65)';ctx.fill();if(n.gold&&n.r>1.2){ctx.beginPath();ctx.arc(n.x,n.y,n.r*3.5,0,Math.PI*2);ctx.fillStyle='rgba(200,168,75,.05)';ctx.fill()}});
-    requestAnimationFrame(draw);
-  }
-  window.addEventListener('resize',resize);resize();draw();
-})();
-
-/* ══════════ PARALLAX ══════════════════════════ */
-window.addEventListener('mousemove',e=>{
-  const x=e.clientX/window.innerWidth-.5,y=e.clientY/window.innerHeight-.5;
-  document.querySelectorAll('.parallax').forEach(el=>{const sp=parseFloat(el.dataset.speed)||.03;el.style.transform=`translate(${x*sp*80}px,${y*sp*40}px)`});
-});
-
-/* ══════════ SCROLL REVEAL ═════════════════════ */
-function observeReveal(){
-  const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('active')})},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
-  document.querySelectorAll('.reveal:not(.active)').forEach(el=>obs.observe(el));
-}
-
-/* ══════════ ACTIVE NAV ════════════════════════ */
-function updateNav(){
-  const secs=['hero','about','projects','research','experience','blogs','writings','contact'];
-  const scrollY=window.scrollY+220;
-  let cur='hero';
-  secs.forEach(id=>{const el=document.getElementById(id);if(el&&el.offsetTop<=scrollY)cur=id});
-  document.querySelectorAll('.nav-item').forEach(a=>a.classList.toggle('active',a.dataset.s===cur));
-}
-window.addEventListener('scroll',updateNav,{passive:true});
-
-/* ══════════ CONTACT ═══════════════════════════ */
-function submitForm(btn){
-  btn.textContent='Transmitting...';btn.disabled=true;
-  setTimeout(()=>{btn.textContent='Transmission Received ✓';btn.style.background='var(--teal)';btn.style.color='#030912';
-    setTimeout(()=>{btn.textContent='Execute_Transmission';btn.disabled=false;btn.style.background='';btn.style.color=''},3500)},1400);
-}
-
-/* ══════════ INIT ══════════════════════════════ */
-document.addEventListener('DOMContentLoaded',()=>{
-  renderProjects();
-  renderResearch();
-  renderTimeline();
-  renderSkillCloud();
-  renderMockups();
-  renderWritings();
-  fetchBlogs();
-  observeReveal();
-  updateNav();
-  hookHover();
+  button.disabled = false;
 });
 </script>
 </body>
