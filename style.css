@@ -1021,3 +1021,119 @@ button:disabled { opacity: 0.6; }
   font-size: 17px;
   line-height: 1.6;
 }
+
+/* ── Motion ── */
+.word {
+  display: inline-block;
+}
+
+.sample-link,
+.feature-shot {
+  overflow: hidden;
+}
+
+.dots-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 34 / 22;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.dots-replaced {
+  display: none;
+}
+
+.ruler .passed {
+  fill: var(--white);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Fade between the home page and the writing pages */
+  @view-transition {
+    navigation: auto;
+  }
+
+  html {
+    interpolate-size: allow-keywords;
+  }
+
+  .word {
+    animation: word-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+    animation-delay: calc(var(--word) * 60ms);
+  }
+
+  .hero-photo {
+    animation: photo-in 1s cubic-bezier(0.7, 0, 0.2, 1) backwards;
+  }
+
+  .rise {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  .risen {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.7s ease-out, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+    transition-delay: calc(var(--order, 0) * 350ms);
+  }
+
+  .rise-slow.risen {
+    transition-duration: 1.2s;
+  }
+
+  .ruler rect {
+    transform-box: fill-box;
+    transform-origin: bottom;
+  }
+
+  .ruler-waiting rect {
+    transform: scaleY(0);
+  }
+
+  .ruler-drawing rect {
+    animation: tick-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+    animation-delay: calc(var(--day) * 16ms);
+  }
+
+  .shot-site,
+  .shot-map {
+    transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  a:hover > .shot-site,
+  a:hover > .shot-map {
+    transform: scale(1.035);
+  }
+
+  .piece-title {
+    transition: transform 0.3s ease-out;
+  }
+
+  .piece:hover .piece-title {
+    transform: translateX(10px);
+  }
+
+  .project::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), content-visibility 0.4s allow-discrete;
+  }
+
+  .project[open]::details-content {
+    height: auto;
+  }
+}
+
+@keyframes word-in {
+  from { opacity: 0; transform: translateY(0.45em); }
+}
+
+@keyframes photo-in {
+  from { clip-path: inset(0 0 100% 0); }
+}
+
+@keyframes tick-in {
+  from { transform: scaleY(0); }
+}
