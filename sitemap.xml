@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Home -->
+  <url>
+    <loc>https://faraazz05.github.io/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/IMG-20251007-WA0140.jpg</image:loc></image:image>
+    <image:image><image:loc>https://faraazz05.github.io/img/copilops.jpg</image:loc></image:image>
+    <image:image><image:loc>https://faraazz05.github.io/img/maison-vela.jpg</image:loc></image:image>
+    <image:image><image:loc>https://faraazz05.github.io/img/vance-cafe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://faraazz05.github.io/img/law-firm.jpg</image:loc></image:image>
+    <image:image><image:loc>https://faraazz05.github.io/img/worth-home.jpg</image:loc></image:image>
+  </url>
+
+  <!-- Live project demos, kept in their own repositories -->
+  <url>
+    <loc>https://faraazz05.github.io/copilops-aip/</loc>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/shakespeare-text-generator/</loc>
+  </url>
+
+  <!-- Writing -->
+  <url>
+    <loc>https://faraazz05.github.io/writing/five-foot-promise.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/five-foot-promise.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/how-does-it-feel.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/how-does-it-feel.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/the-weight-of-tears.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/the-weight-of-tears.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/the-preface-of-forsaken-ka.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/the-preface-of-forsaken-ka.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/who-am-i.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/who-am-i.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/the-void.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/the-void.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/oh-my-sweet-little-dreamer.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/oh-my-sweet-little-dreamer.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/the-sin-of-choosing-yourself.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/the-sin-of-choosing-yourself.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/birth-is-a-curse.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/birth-is-a-curse.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/death-a-gift-or-a-foe.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/death-a-gift-or-a-foe.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/the-cage-of-time.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/the-cage-of-time.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://faraazz05.github.io/writing/the-prayer-before-the-fall.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://faraazz05.github.io/writing/share/the-prayer-before-the-fall.jpg</image:loc></image:image>
+  </url>
+
+</urlset>

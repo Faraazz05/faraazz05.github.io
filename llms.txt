@@ -1,0 +1,42 @@
+# Mohd Faraz
+
+> Mohd Faraz is an AI engineer in Delhi who works on aviation data at IFOA, builds multi-agent AI systems and business websites, and writes poems and prose.
+
+- Name: Mohd Faraz, known as Faraz. Username: faraazz05
+- Based in: Delhi, India
+- Job: aeronautical data engineer at IFOA, since November 2026
+- Also: independent AI researcher and freelance engineer, open to freelance work
+- Contact: sp_mohdfaraz@outlook.com
+
+## Projects
+
+- [SENTINEL](https://github.com/Faraazz05/SENTINEL): early warnings for extreme weather, meant for all 748 districts in India. In progress.
+- [CopilOPS AIP](https://faraazz05.github.io/copilops-aip/): a map of Belgian and Luxembourg airspace for flight dispatchers.
+- [Customer Health Forensics](https://github.com/Faraazz05/churn-forensics): predicts which customers are about to leave, and shows why.
+- [Aegis-9](https://github.com/Faraazz05/Aegis-9): seven agents that plan the response to infrastructure failures. Hackathon finalist.
+- [NEXUS](https://github.com/Faraazz05/NEXUS): a multi-agent system that runs tasks in the background on a laptop. The repository holds the documentation.
+- [Shakespeare text generator](https://faraazz05.github.io/shakespeare-text-generator/): an LSTM next to DistilGPT2, with explanations.
+- RHEA: follows lab results for people with rare diseases. In progress.
+
+## Articles
+
+- [I Built a Personal AI Operating System on a 4GB Laptop With No GPU. Here Is What Actually Broke.](https://pub.towardsai.net/i-built-a-personal-ai-operating-system-on-a-4gb-laptop-with-no-gpu-here-is-what-actually-broke-2f74d98b8f87)
+- [Hallucination Is a Memory Problem: Why No Amount of RLHF Will Fix It](https://pub.towardsai.net/hallucination-is-a-memory-problem-why-no-amount-of-rlhf-will-fix-it-b97ee976e0f3)
+- [Explainability AI (XAI): Inside the Black Box Nobody Talks About](https://faraazz05.medium.com/explainability-ai-xai-inside-the-black-box-nobody-talks-about-57aaacde109c)
+- [The Memory Paradox: Why AI Systems Need to Forget to Remember](https://faraazz05.medium.com/the-memory-paradox-why-ai-systems-need-to-forget-to-remember-5dd1c99889d0)
+- [How a Frontend Mistake Cost Me an IBM Hackathon Win and What It Taught Me About Building Fast](https://faraazz05.medium.com/how-a-frontend-mistake-cost-me-an-ibm-hackathon-win-and-what-it-taught-me-about-building-fast-e87e55000c01)
+
+## Writing
+
+- [Five Foot Promise](https://faraazz05.github.io/writing/five-foot-promise.html): Poem
+- [How does it feel?](https://faraazz05.github.io/writing/how-does-it-feel.html): Poem
+- [The Weight Of Tears](https://faraazz05.github.io/writing/the-weight-of-tears.html): Poem
+- [The Preface of Forsaken Ka](https://faraazz05.github.io/writing/the-preface-of-forsaken-ka.html): Novel, preface
+- [Who am I?](https://faraazz05.github.io/writing/who-am-i.html): Monologue
+- [The Void.](https://faraazz05.github.io/writing/the-void.html): Prose
+- [Oh my sweet little dreamer](https://faraazz05.github.io/writing/oh-my-sweet-little-dreamer.html): Poem
+- [The sin of choosing yourself](https://faraazz05.github.io/writing/the-sin-of-choosing-yourself.html): Poem
+- [Birth is a curse](https://faraazz05.github.io/writing/birth-is-a-curse.html): Prose
+- [Death: a gift or a foe?](https://faraazz05.github.io/writing/death-a-gift-or-a-foe.html): Monologue
+- [The cage of time](https://faraazz05.github.io/writing/the-cage-of-time.html): Prose
+- [The prayer before the fall](https://faraazz05.github.io/writing/the-prayer-before-the-fall.html): Prose
