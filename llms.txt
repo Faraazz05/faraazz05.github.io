@@ -10,7 +10,8 @@
 
 ## Projects
 
-- [SENTINEL](https://github.com/Faraazz05/SENTINEL): early warnings for extreme weather, meant for all 748 districts in India. In progress.
+- [SENTINEL](https://github.com/Faraazz05/SENTINEL-DOCS): early warnings for extreme weather, meant for all 748 districts in India. Daily flood forecasts for five districts so far. Research, in progress. Private code, open docs.
+- [TradeDesk](https://github.com/Faraazz05/Trade-desk-doc): turns a buyer's email into an export or import quotation that a person can approve. A demo with made-up data. Private code, open docs.
 - [CopilOPS AIP](https://faraazz05.github.io/copilops-aip/): a map of Belgian and Luxembourg airspace for flight dispatchers.
 - [Customer Health Forensics](https://github.com/Faraazz05/churn-forensics): predicts which customers are about to leave, and shows why.
 - [Aegis-9](https://github.com/Faraazz05/Aegis-9): seven agents that plan the response to infrastructure failures. Hackathon finalist.
