@@ -416,10 +416,39 @@ button:disabled { opacity: 0.6; }
   max-width: 60ch;
 }
 
+.sample-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sample-heading {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
 .samples {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-  gap: 40px 32px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 16px;
+  margin-top: 12px;
+}
+
+@media (min-width: 900px) {
+  .samples {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 32px;
+  }
+}
+
+.samples-more {
+  margin: 12px 0 0;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 72ch;
 }
 
 .sample {

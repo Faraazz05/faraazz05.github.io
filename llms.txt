@@ -18,6 +18,25 @@
 - [Shakespeare text generator](https://faraazz05.github.io/shakespeare-text-generator/): an LSTM next to DistilGPT2, with explanations.
 - RHEA: follows lab results for people with rare diseases. In progress.
 
+## Freelance work
+
+- [Freelance site](https://faraazz05.vercel.app/): services, prices and contact. Faraz designs and builds, and Deepanshi Soni looks after clients.
+- [All demos](https://faraazz05.vercel.app/demos.html): 13 sample websites for made-up businesses and 11 sample systems with made-up data.
+- [FreeFlow](https://www.freeflowphysiotherapy.com/): client website for a physiotherapy clinic in Gurgaon.
+- [Dharani Muppana](https://dharanimuppana15.github.io/): client portfolio for a business analyst.
+- [Five Doors](https://ecommerce-faraazz05.vercel.app/): sample. Online store. Pick a department and the whole shop changes.
+- [Maison Vela](https://restaurant-faraazz05.vercel.app/): sample. Restaurant, with menus and table booking.
+- [Long Stride](https://physiotherapy-clinic-faraazz05.vercel.app/): sample. Physiotherapy clinic. Tap the runner where it hurts.
+- [Court Street](https://gym-faraazz05.vercel.app/): sample. Gym. The bar loads up with how often you train.
+- [Palm Ferry House](https://hotel-faraazz05.vercel.app/): sample. Hotel on a river, from sunrise to night.
+- [Tannery Lane](https://interior-designer-faraazz05.vercel.app/): sample. Interior designer. Repaint a real room.
+- [AI agents](https://faraazz05.vercel.app/demo/agents/index.html): sample. Give them a job and decide how much they may do alone.
+- [Chatbot](https://faraazz05.vercel.app/demo/chatbot/index.html): sample. Chat as the patient and watch the clinic’s side fill in.
+- [CRM](https://faraazz05.vercel.app/demo/crm/index.html): sample. Move a home buyer from first message to sold.
+- [AI for documents](https://faraazz05.vercel.app/demo/documents/index.html): sample. Ask a question and see the line the answer came from.
+- [Workflow](https://faraazz05.vercel.app/demo/workflow/index.html): sample. Run it, open each step, then break one on purpose.
+- [Export documents](https://faraazz05.vercel.app/demo/exporter/index.html): sample. Type an order once and four documents fill themselves in.
+
 ## Articles
 
 - [I Built a Personal AI Operating System on a 4GB Laptop With No GPU. Here Is What Actually Broke.](https://pub.towardsai.net/i-built-a-personal-ai-operating-system-on-a-4gb-laptop-with-no-gpu-here-is-what-actually-broke-2f74d98b8f87)
