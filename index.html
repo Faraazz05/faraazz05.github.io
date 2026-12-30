@@ -108,7 +108,7 @@
      "item": {
       "@type": "CreativeWork",
       "name": "SENTINEL",
-      "description": "Early warnings for extreme weather, meant for every district in India.",
+      "description": "An early warning system for India’s districts, starting with floods.",
       "author": {
        "@id": "https://faraazz05.github.io/#faraz"
       },
@@ -266,7 +266,7 @@
      "answerCount": 1,
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "An early warning system for extreme weather that I’m building for India. It’s meant to cover all 748 districts. So far it makes daily flood forecasts for five, with reasons in English and Hindi, and a person approves each warning. It’s still research. The code is private and the docs are open.",
+      "text": "An early warning system that I’m building for India’s districts, starting with floods. Ten agents make a flood forecast each morning for five districts, with reasons in English and Hindi, and officers can approve or change each result. It’s meant to cover all 748 districts one day. It’s research, not an official warning service.",
       "url": "https://faraazz05.github.io/#sentinel",
       "author": {
        "@id": "https://faraazz05.github.io/#faraz"
@@ -325,7 +325,7 @@
 </nav>
 <div class="hero-copy">
 <h1 class="hero-title"><span class="word" style="--word: 0">I’m</span> <span class="word" style="--word: 1">Faraz.</span> <span class="word" style="--word: 2">I</span> <span class="word" style="--word: 3">build</span> <span class="word" style="--word: 4">AI</span> <span class="word" style="--word: 5">systems,</span> <span class="word" style="--word: 6">and</span> <span class="word" style="--word: 7">I</span> <span class="word" style="--word: 8">write.</span></h1>
-<p class="hero-intro">I’m an aeronautical data engineer at IFOA, putting the world’s airports, airspace and flight routes on one map. Outside work, I’m building weather warnings for every district in India, writing a paper on how AI could remember, and building websites and systems for businesses. I live in Delhi.</p>
+<p class="hero-intro">I’m an aeronautical data engineer at IFOA, putting the world’s airports, airspace and flight routes on one map. Outside work, I’m building an early warning system for floods in India, writing a paper on how AI could remember, and building websites and systems for businesses. I live in Delhi.</p>
 <div class="hero-links">
 <a href="mailto:sp_mohdfaraz@outlook.com" class="button-email">Email me</a>
 <a href="https://github.com/Faraazz05" target="_blank" rel="noopener" class="link">GitHub</a>
@@ -360,21 +360,13 @@
 </figure>
 </article>
 
-<article class="feature">
-<div class="feature-text">
-<h3 class="feature-title">CopilOPS AIP</h3>
-<p class="feature-lead">A live map of Belgian and Luxembourg airspace for flight dispatchers.</p>
-<p class="feature-body">It reads the official aviation publications, which are messy and change every 28 days, and turns them into a map and an API. When a value is missing from the source it says so. It never fills in a guess, because a guessed runway surface is dangerous.</p>
-<div class="link-row"><a href="https://faraazz05.github.io/copilops-aip/" target="_blank" rel="noopener" class="text-link">Open the map</a><a href="https://github.com/faraazz05/copilops-aip" target="_blank" rel="noopener" class="text-link">Code on GitHub</a></div>
-</div>
-<a href="https://faraazz05.github.io/copilops-aip/" target="_blank" rel="noopener" class="feature-shot"><img src="img/copilops.jpg" width="1360" height="835" loading="lazy" alt="CopilOPS map showing airports and airspace zones over Belgium" class="shot-map"></a>
-</article>
-
 <article class="feature-dark">
 <div class="feature-dark-text">
 <h3 class="feature-title">SENTINEL</h3>
-<p class="feature-lead">Early warnings for extreme weather, for every district in India.</p>
-<p class="feature-dark-body">The weather data already exists. It just doesn’t reach people at district level in time. SENTINEL uses a group of agents to read the forecasts, work out the risk and explain it, and an officer approves each warning before it goes out. So far it makes daily flood forecasts for five districts, with reasons in English and Hindi. It’s still research, so it isn’t for real emergencies yet. The code is private and the docs are open.</p>
+<p class="feature-lead">An early warning system for India’s districts, starting with floods.</p>
+<p class="feature-dark-body">The weather data already exists. It just doesn’t reach people at district level in time. Each morning, ten agents turn the forecast into a flood risk for five districts, with the reasons in English and Hindi. Officers can approve or change each result, and forecasts are compared with what really happened.</p>
+<p class="feature-dark-body">There’s also a 2D and 3D map of India with rain, heat, storms, air quality and moving wind. I’m now training a transformer on weather, river flow, NASA data and land height for 16 districts. It has to beat the current model before it goes in.</p>
+<p class="feature-dark-body">It all runs on a laptop with no GPU. It’s research, not an official warning service, and it still raises too many false alarms. The code is private.</p>
 <div><a href="https://github.com/Faraazz05/SENTINEL-DOCS" target="_blank" rel="noopener" class="text-link-light">Docs on GitHub</a></div>
 </div>
 <figure class="dots">
@@ -390,6 +382,13 @@
 <span class="project-status">Demo</span>
 </summary>
 <div class="project-body"><p class="project-text">It reads the request, compares suppliers, works out the price and checks the documents, and then a person approves it. Every value is tied to the buyer’s own words. If something is vague, it becomes a question, not a guess.</p><p class="project-text">The language model only reads and writes text. Fixed rules do the ranking, prices and document checks, so an expired certificate or too thin a margin blocks approval. The companies and prices in it are made up. The code is private and the docs are open.</p><div class="link-row"><a href="https://github.com/Faraazz05/Trade-desk-doc" target="_blank" rel="noopener" class="text-link">Docs on GitHub</a></div></div>
+</details><details class="project">
+<summary class="project-summary">
+<h3 class="project-name">CopilOPS AIP</h3>
+<span class="project-line">A live map of Belgian and Luxembourg airspace for flight dispatchers.</span>
+<span class="project-status">Finished</span>
+</summary>
+<div class="project-body"><p class="project-text">It reads the official aviation publications, which are messy and change every 28 days, and turns them into a map and an API. When a value is missing from the source it says so. It never fills in a guess, because a guessed runway surface is dangerous.</p><div class="link-row"><a href="https://faraazz05.github.io/copilops-aip/" target="_blank" rel="noopener" class="text-link">Open the map</a><a href="https://github.com/faraazz05/copilops-aip" target="_blank" rel="noopener" class="text-link">Code on GitHub</a></div></div>
 </details><details class="project">
 <summary class="project-summary">
 <h3 class="project-name">Customer Health Forensics</h3>
@@ -537,7 +536,7 @@
 <div id="freelance" class="answer"><dt class="answer-question">Do you take freelance work?</dt><dd class="answer-text">Yes. I build websites, online shops, chatbots, automations, AI tools and custom systems such as CRMs. Services and prices are at <a href="https://faraazz05.vercel.app/" target="_blank" rel="noopener">faraazz05.vercel.app</a>. Send me an email or a WhatsApp message and tell me what you need.</dd></div>
 <div id="business-website" class="answer"><dt class="answer-question">Can you build a website for my business?</dt><dd class="answer-text">Yes. I’ve built sites for a physiotherapy clinic, an online shop and a business analyst. There are also 13 live sample websites, for businesses such as a restaurant, a gym, a hotel and an online store, so you can see the kind of thing I’d make.</dd></div>
 <div id="kind-of-ai" class="answer"><dt class="answer-question">What kind of AI do you work on?</dt><dd class="answer-text">Mostly multi-agent systems, where several programs each do one job and pass the work along. SENTINEL watches the weather, RHEA follows lab results for people with rare diseases, and NEXUS runs tasks on my laptop. I also work on explainable AI and AI memory.</dd></div>
-<div id="sentinel" class="answer"><dt class="answer-question">What is SENTINEL?</dt><dd class="answer-text">An early warning system for extreme weather that I’m building for India. It’s meant to cover all 748 districts. So far it makes daily flood forecasts for five, with reasons in English and Hindi, and a person approves each warning. It’s still research. The code is private and the docs are open.</dd></div>
+<div id="sentinel" class="answer"><dt class="answer-question">What is SENTINEL?</dt><dd class="answer-text">An early warning system that I’m building for India’s districts, starting with floods. Ten agents make a flood forecast each morning for five districts, with reasons in English and Hindi, and officers can approve or change each result. It’s meant to cover all 748 districts one day. It’s research, not an official warning service.</dd></div>
 <div id="eaip" class="answer"><dt class="answer-question">What is an eAIP?</dt><dd class="answer-text">An electronic Aeronautical Information Publication. It’s the official source where a country publishes its airports, airspace and air routes.</dd></div>
 <div id="airac" class="answer"><dt class="answer-question">What is the AIRAC cycle?</dt><dd class="answer-text">AIRAC stands for Aeronautical Information Regulation and Control. It’s the fixed 28-day schedule for changes to aviation data, so everyone switches to the new data on the same day.</dd></div>
 </dl>
